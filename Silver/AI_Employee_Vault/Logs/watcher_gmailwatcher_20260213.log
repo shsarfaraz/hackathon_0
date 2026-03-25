@@ -1,0 +1,10 @@
+2026-02-13 02:47:28,667 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-13 02:47:28,888 - GmailWatcher - INFO - Starting GmailWatcher
+2026-02-13 02:47:32,047 - GmailWatcher - INFO - Found 4 new important emails
+2026-02-13 02:47:32,085 - GmailWatcher - INFO - Created action file for email: EMAIL_19bfb4db9013802a_Security_alert.md
+2026-02-13 02:47:32,089 - GmailWatcher - INFO - Created action file for email: EMAIL_19be1074040b2f77_Security_alert.md
+2026-02-13 02:47:32,092 - GmailWatcher - INFO - Created action file for email: EMAIL_19bad130711d2b91_Latest_Accounts_Software_Jan_2026.md
+2026-02-13 02:47:32,135 - GmailWatcher - INFO - Created action file for email: EMAIL_19bab972d0ad42d1_ubuntu_password.md
+2026-02-13 02:47:32,137 - GmailWatcher - INFO - Processed 4 new items
+2026-02-13 02:49:32,491 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-13 02:51:32,838 - GmailWatcher - INFO - Found 0 new important emails

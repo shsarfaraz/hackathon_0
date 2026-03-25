@@ -1,0 +1,25 @@
+2026-03-08 18:18:56,384 - GmailWatcher - INFO - Loaded 161 processed email IDs from file
+2026-03-08 18:18:56,562 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-08 18:18:56,734 - GmailWatcher - INFO - Starting GmailWatcher
+2026-03-08 18:18:58,418 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-03-08 18:19:04,585 - GmailWatcher - INFO - Found 8 new unread emails
+2026-03-08 18:19:04,674 - GmailWatcher - INFO - Created action file for email: EMAIL_19ccd166bcb30291_FAHAD_accepted_your_invitation_explore_their_netwo.md
+2026-03-08 18:19:04,679 - GmailWatcher - INFO - Created action file for email: EMAIL_19ccca88d7f6e7de_Mahnoor_accepted_your_invitation_explore_their_net.md
+2026-03-08 18:19:04,683 - GmailWatcher - INFO - Created action file for email: EMAIL_19ccc3afdb11ab18_Sarfaraz_your_job_alert_for_Software_Engineer_in_U.md
+2026-03-08 18:19:04,688 - GmailWatcher - INFO - Created action file for email: EMAIL_19ccc24c98e230ab_Invoice_Need.md
+2026-03-08 18:19:04,691 - GmailWatcher - INFO - Created action file for email: EMAIL_19ccbc09d76d79cd_Youre_now_open_to_work_-_we_can_help_you_get_notic.md
+2026-03-08 18:19:04,697 - GmailWatcher - INFO - Created action file for email: EMAIL_19cc7c69969c1d29_Curious_about_the_fastest_growing_tech_skills.md
+2026-03-08 18:19:04,700 - GmailWatcher - INFO - Created action file for email: EMAIL_19cbee55edf6325e_New_from_Google_Go_from_familiar_to_AI_fluent_in_1.md
+2026-03-08 18:19:04,703 - GmailWatcher - INFO - Created action file for email: EMAIL_19cb92cd3c5e22b8_Invoice_Needed.md
+2026-03-08 18:19:04,704 - GmailWatcher - INFO - Processed 8 new items
+2026-03-08 18:21:05,089 - GmailWatcher - INFO - Found 0 new unread emails
+2026-03-08 18:23:06,253 - GmailWatcher - INFO - Found 1 new unread emails
+2026-03-08 18:23:06,334 - GmailWatcher - INFO - Created action file for email: EMAIL_19ccd9bcacd8f1c4_Delivery_Status_Notification_Failure.md
+2026-03-08 18:23:06,336 - GmailWatcher - INFO - Processed 1 new items
+2026-03-08 18:25:06,752 - GmailWatcher - INFO - Found 0 new unread emails
+2026-03-08 18:27:09,951 - GmailWatcher - INFO - Found 0 new unread emails
+2026-03-08 18:29:10,660 - GmailWatcher - INFO - Found 0 new unread emails
+2026-03-08 18:31:11,018 - GmailWatcher - INFO - Found 0 new unread emails
+2026-03-08 18:33:11,477 - GmailWatcher - INFO - Found 0 new unread emails
+2026-03-08 18:35:11,840 - GmailWatcher - INFO - Found 0 new unread emails
+2026-03-08 18:37:12,202 - GmailWatcher - INFO - Found 0 new unread emails

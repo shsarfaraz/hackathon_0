@@ -1,0 +1,16 @@
+2026-02-19 06:36:59,544 - INFO - AI Employee Scheduler initialized
+2026-02-19 06:36:59,548 - INFO - Scheduler started
+2026-02-19 06:36:59,558 - INFO - Scheduler started
+2026-02-19 06:36:59,562 - INFO - Added job "Generate daily CEO briefing" to job store "default"
+2026-02-19 06:36:59,566 - INFO - Added job "Weekly business audit" to job store "default"
+2026-02-19 06:36:59,569 - INFO - Added job "Monthly business report" to job store "default"
+2026-02-19 06:36:59,570 - INFO - Default jobs scheduled
+2026-02-19 06:43:32,748 - INFO - AI Employee Scheduler initialized
+2026-02-19 06:43:32,750 - INFO - Scheduler started
+2026-02-19 06:43:32,752 - INFO - Scheduler started
+2026-02-19 06:43:32,753 - INFO - Added job "Generate daily CEO briefing" to job store "default"
+2026-02-19 06:43:32,754 - INFO - Added job "Weekly business audit" to job store "default"
+2026-02-19 06:43:32,755 - INFO - Added job "Monthly business report" to job store "default"
+2026-02-19 06:43:32,755 - INFO - Default jobs scheduled
+2026-02-19 06:58:18,547 - INFO - Scheduler has been shut down
+2026-02-19 06:58:18,550 - INFO - Scheduler stopped

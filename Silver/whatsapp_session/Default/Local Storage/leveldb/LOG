@@ -1,0 +1,6 @@
+2026/03/08-18:34:56.500 5514 Reusing MANIFEST E:\GenerativeAI\hackathon_0\Silver\whatsapp_session\Default\Local Storage\leveldb/MANIFEST-000001
+2026/03/08-18:34:56.528 5514 Recovering log #124
+2026/03/08-18:34:56.531 5514 Reusing old log E:\GenerativeAI\hackathon_0\Silver\whatsapp_session\Default\Local Storage\leveldb/000124.log 
+2026/03/08-18:36:57.566 4c34 Level-0 table #127: started
+2026/03/08-18:37:00.235 4c34 Level-0 table #127: 12771 bytes OK
+2026/03/08-18:37:01.766 4c34 Delete type=0 #124

@@ -1,0 +1,183 @@
+2026-02-23 09:11:27,528 - GmailWatcher - INFO - Loaded 141 processed email IDs from file
+2026-02-23 09:11:27,696 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-23 09:11:27,767 - GmailWatcher - INFO - Starting GmailWatcher
+2026-02-23 09:11:28,750 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-23 09:11:30,454 - GmailWatcher - INFO - Found 1 new unread emails
+2026-02-23 09:11:30,494 - GmailWatcher - INFO - Created action file for email: EMAIL_19c866b4c728e7fd_user_guide_documentation.md
+2026-02-23 09:11:30,495 - GmailWatcher - INFO - Processed 1 new items
+2026-02-23 09:13:31,222 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 09:15:32,278 - GmailWatcher - INFO - Found 1 new unread emails
+2026-02-23 09:15:32,340 - GmailWatcher - INFO - Created action file for email: EMAIL_19c88b4a2b783189_Invoice_Need_for_Rs_5005.md
+2026-02-23 09:15:32,341 - GmailWatcher - INFO - Processed 1 new items
+2026-02-23 09:17:32,693 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 09:19:33,062 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 09:21:33,409 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 09:23:33,784 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 09:25:34,142 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 09:27:34,490 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 09:29:34,951 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 09:31:35,297 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 09:33:35,655 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 09:35:35,999 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 09:37:36,343 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 09:39:36,790 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 09:41:37,260 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 09:43:37,884 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 09:45:38,300 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 09:47:38,851 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 09:49:39,302 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 09:51:39,700 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 09:53:40,209 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 09:55:40,649 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 09:57:41,243 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 09:59:26,151 - GmailWatcher - INFO - Stopping GmailWatcher due to keyboard interrupt
+2026-02-23 10:35:45,611 - GmailWatcher - INFO - Loaded 143 processed email IDs from file
+2026-02-23 10:35:45,861 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-23 10:35:46,030 - GmailWatcher - INFO - Starting GmailWatcher
+2026-02-23 10:35:48,214 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-23 10:35:49,845 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 10:37:50,212 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 10:49:50,688 - GmailWatcher - INFO - Loaded 143 processed email IDs from file
+2026-02-23 10:49:50,693 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-23 10:49:50,704 - GmailWatcher - INFO - Starting GmailWatcher
+2026-02-23 10:49:51,568 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-23 10:49:52,888 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 10:51:53,241 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 10:53:53,617 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 10:55:53,967 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 10:57:54,318 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 10:59:54,661 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 11:01:55,014 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 11:03:55,392 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 11:20:20,014 - GmailWatcher - INFO - Loaded 143 processed email IDs from file
+2026-02-23 11:20:20,115 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-23 11:20:20,146 - GmailWatcher - INFO - Starting GmailWatcher
+2026-02-23 11:20:21,533 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-23 11:20:23,247 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 11:22:23,599 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 11:23:27,966 - GmailWatcher - INFO - Loaded 143 processed email IDs from file
+2026-02-23 11:23:27,971 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-23 11:23:27,975 - GmailWatcher - INFO - Starting GmailWatcher
+2026-02-23 11:23:29,220 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-23 11:23:30,975 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 11:25:24,147 - GmailWatcher - INFO - Stopping GmailWatcher due to keyboard interrupt
+2026-02-23 11:30:16,973 - GmailWatcher - INFO - Loaded 143 processed email IDs from file
+2026-02-23 11:30:16,983 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-23 11:30:17,005 - GmailWatcher - INFO - Starting GmailWatcher
+2026-02-23 11:30:21,268 - GmailWatcher - ERROR - Error checking Gmail: Unable to find the server at gmail.googleapis.com
+2026-02-23 11:32:21,674 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-23 11:32:23,862 - GmailWatcher - INFO - Found 1 new unread emails
+2026-02-23 11:32:23,934 - GmailWatcher - INFO - Created action file for email: EMAIL_19c89325650e37d6_Invoice_Need_for_Rs_5005.md
+2026-02-23 11:32:23,935 - GmailWatcher - INFO - Processed 1 new items
+2026-02-23 11:34:24,277 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 11:36:24,773 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 11:38:25,133 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 11:40:25,488 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 11:42:26,003 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 11:44:26,480 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 11:46:27,201 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 11:48:27,573 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 11:50:36,679 - GmailWatcher - INFO - Loaded 144 processed email IDs from file
+2026-02-23 11:50:36,705 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-23 11:50:36,734 - GmailWatcher - INFO - Starting GmailWatcher
+2026-02-23 11:50:38,588 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-23 11:50:41,422 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 11:52:41,789 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 11:54:42,169 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 11:57:16,839 - GmailWatcher - INFO - Loaded 144 processed email IDs from file
+2026-02-23 11:57:16,865 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-23 11:57:16,893 - GmailWatcher - INFO - Starting GmailWatcher
+2026-02-23 11:57:18,073 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-23 11:57:19,802 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 11:59:20,221 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 12:01:20,599 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 12:03:20,959 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 12:05:21,318 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 12:32:36,289 - GmailWatcher - INFO - Loaded 144 processed email IDs from file
+2026-02-23 12:32:36,342 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-23 12:32:36,358 - GmailWatcher - INFO - Starting GmailWatcher
+2026-02-23 12:32:37,613 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-23 12:32:39,641 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 12:34:40,080 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 12:36:40,439 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 12:38:40,781 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 12:40:41,198 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 12:42:41,547 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 12:44:41,917 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 12:46:42,321 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 12:48:42,672 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 12:50:43,056 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 12:52:43,461 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 12:54:43,825 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 12:56:44,168 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 12:58:44,550 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 13:00:44,935 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 13:02:45,686 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 13:04:46,099 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 13:06:46,628 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 13:08:47,020 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 13:10:47,382 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 13:12:47,769 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 13:14:48,187 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 13:16:48,568 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 13:18:49,037 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 13:56:13,958 - GmailWatcher - ERROR - Error checking Gmail: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-02-23 13:58:15,539 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 14:00:16,064 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 14:02:16,457 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 14:04:16,821 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 14:06:17,499 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 14:08:18,079 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 14:10:18,452 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 14:12:18,850 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 14:14:19,247 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 14:16:19,661 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 14:18:20,033 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 14:20:20,814 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 14:21:57,325 - GmailWatcher - INFO - Loaded 144 processed email IDs from file
+2026-02-23 14:21:57,390 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-23 14:21:57,459 - GmailWatcher - INFO - Starting GmailWatcher
+2026-02-23 14:21:59,334 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-23 14:22:01,495 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 14:24:01,858 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 14:26:02,235 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 14:27:58,265 - GmailWatcher - INFO - Loaded 144 processed email IDs from file
+2026-02-23 14:27:58,270 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-23 14:27:58,275 - GmailWatcher - INFO - Starting GmailWatcher
+2026-02-23 14:27:59,187 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-23 14:28:00,640 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 14:30:01,001 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 14:38:41,635 - GmailWatcher - INFO - Loaded 144 processed email IDs from file
+2026-02-23 14:38:41,639 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-23 14:38:41,652 - GmailWatcher - INFO - Starting GmailWatcher
+2026-02-23 14:38:42,565 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-23 14:38:44,005 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 14:40:44,361 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 14:42:44,744 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 14:49:59,168 - GmailWatcher - INFO - Loaded 144 processed email IDs from file
+2026-02-23 14:49:59,182 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-23 14:49:59,203 - GmailWatcher - INFO - Starting GmailWatcher
+2026-02-23 14:50:00,179 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-23 14:50:01,532 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 14:52:01,932 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 14:54:02,329 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 14:56:02,710 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 14:58:16,010 - GmailWatcher - INFO - Loaded 144 processed email IDs from file
+2026-02-23 14:58:16,016 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-23 14:58:16,029 - GmailWatcher - INFO - Starting GmailWatcher
+2026-02-23 14:58:17,083 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-23 14:58:18,578 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 15:00:18,946 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 15:02:19,329 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 15:04:19,702 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 15:06:20,070 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 15:08:20,552 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 15:10:20,912 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 15:12:28,218 - GmailWatcher - INFO - Loaded 144 processed email IDs from file
+2026-02-23 15:12:28,259 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-23 15:12:28,283 - GmailWatcher - INFO - Starting GmailWatcher
+2026-02-23 15:12:29,473 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-23 15:12:30,930 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 15:14:31,393 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 15:16:31,795 - GmailWatcher - INFO - Found 0 new unread emails
+2026-02-23 15:18:32,182 - GmailWatcher - INFO - Found 0 new unread emails

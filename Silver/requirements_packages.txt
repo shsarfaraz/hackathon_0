@@ -1,0 +1,9 @@
+watchdog
+pyyaml
+playwright
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+apscheduler
+pydantic
+requests

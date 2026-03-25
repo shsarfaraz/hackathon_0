@@ -1,0 +1,311 @@
+2026-02-13 00:00:20,489 - INFO - Successfully initialized model: gemini-1.5-flash
+2026-02-13 00:00:20,489 - INFO - Gemini Wrapper initialized successfully
+2026-02-13 00:00:20,489 - INFO - AI Employee Orchestrator initialized
+2026-02-13 00:00:20,489 - INFO - Starting orchestrator cycle
+2026-02-13 00:00:20,602 - INFO - Initializing Email MCP Server
+2026-02-13 00:00:20,605 - INFO - Initializing Browser MCP Server
+2026-02-13 00:00:21,613 - INFO - MCP servers initialized successfully (email MCP active, browser MCP may be limited)
+2026-02-13 00:00:21,613 - INFO - Processing item: TEST_FILE_001.md
+2026-02-13 00:00:21,662 - INFO - Executing skill: Manage_Tasks with params: {'task_file': 'AI_Employee_Vault\\Needs_Action\\TEST_FILE_001.md', 'destination': 'done'}
+2026-02-13 00:00:21,663 - INFO - Calling Gemini API with prompt: 
+                Manage this task: {'task_file': 'AI_Employee_Vault\\Needs_Action\\TEST_FILE_001.md'...
+2026-02-13 00:00:22,649 - ERROR - Gemini API call failed: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-13 00:00:22,652 - INFO - Dashboard updated with activity: Executed skill: Manage_Tasks at 00:00:22
+2026-02-13 00:00:22,689 - INFO - Item processed and moved to Done: TEST_FILE_001.md
+2026-02-13 00:00:22,697 - INFO - Dashboard updated with file info: TEST_FILE_001.md
+2026-02-13 00:00:22,698 - INFO - Orchestrator cycle completed
+2026-02-13 00:02:49,749 - INFO - Successfully initialized model: gemini-1.5-flash
+2026-02-13 00:02:49,750 - INFO - Gemini Wrapper initialized successfully
+2026-02-13 00:02:49,751 - INFO - AI Employee Orchestrator initialized
+2026-02-13 00:02:49,752 - INFO - Starting continuous orchestrator (interval: 30s)
+2026-02-13 00:02:49,752 - INFO - Starting orchestrator cycle
+2026-02-13 00:02:49,861 - INFO - Initializing Email MCP Server
+2026-02-13 00:02:49,866 - INFO - Initializing Browser MCP Server
+2026-02-13 00:02:50,884 - INFO - MCP servers initialized successfully (email MCP active, browser MCP may be limited)
+2026-02-13 00:02:50,885 - INFO - Moved inbox item to Needs_Action: 32.md
+2026-02-13 00:02:50,886 - INFO - Orchestrator cycle completed
+2026-02-13 00:03:20,886 - INFO - Starting orchestrator cycle
+2026-02-13 00:03:20,887 - INFO - Processing item: 32.md
+2026-02-13 00:03:20,891 - INFO - Executing skill: Manage_Tasks with params: {'task_file': 'AI_Employee_Vault\\Needs_Action\\32.md', 'destination': 'done'}
+2026-02-13 00:03:20,891 - INFO - Calling Gemini API with prompt: 
+                Manage this task: {'task_file': 'AI_Employee_Vault\\Needs_Action\\32.md', 'destinat...
+2026-02-13 00:03:21,444 - ERROR - Gemini API call failed: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-13 00:03:21,451 - INFO - Dashboard updated with activity: Executed skill: Manage_Tasks at 00:03:21
+2026-02-13 00:03:21,495 - INFO - Item processed and moved to Done: 32.md
+2026-02-13 00:03:21,501 - INFO - Dashboard updated with file info: 32.md
+2026-02-13 00:03:21,501 - INFO - Orchestrator cycle completed
+2026-02-13 00:03:51,502 - INFO - Starting orchestrator cycle
+2026-02-13 00:03:51,507 - INFO - Orchestrator cycle completed
+2026-02-13 00:04:21,510 - INFO - Starting orchestrator cycle
+2026-02-13 00:04:21,511 - INFO - Orchestrator cycle completed
+2026-02-13 00:07:41,556 - INFO - Successfully initialized model: gemini-1.5-flash
+2026-02-13 00:07:41,557 - INFO - Gemini Wrapper initialized successfully
+2026-02-13 00:07:41,557 - INFO - AI Employee Orchestrator initialized
+2026-02-13 00:07:55,377 - INFO - Successfully initialized model: gemini-1.5-flash
+2026-02-13 00:07:55,377 - INFO - Gemini Wrapper initialized successfully
+2026-02-13 00:07:55,378 - INFO - AI Employee Orchestrator initialized
+2026-02-13 00:07:55,378 - INFO - Starting orchestrator cycle
+2026-02-13 00:07:55,496 - INFO - Initializing Email MCP Server
+2026-02-13 00:07:55,500 - INFO - Initializing Browser MCP Server
+2026-02-13 00:07:56,499 - INFO - MCP servers initialized successfully (email MCP active, browser MCP may be limited)
+2026-02-13 00:07:56,500 - INFO - Moved inbox item to Needs_Action: TEST_FILE_002.md
+2026-02-13 00:07:56,500 - INFO - Orchestrator cycle completed
+2026-02-13 00:08:07,473 - INFO - Successfully initialized model: gemini-1.5-flash
+2026-02-13 00:08:07,473 - INFO - Gemini Wrapper initialized successfully
+2026-02-13 00:08:07,473 - INFO - AI Employee Orchestrator initialized
+2026-02-13 00:08:07,473 - INFO - Starting orchestrator cycle
+2026-02-13 00:08:07,606 - INFO - Initializing Email MCP Server
+2026-02-13 00:08:07,611 - INFO - Initializing Browser MCP Server
+2026-02-13 00:08:08,600 - INFO - MCP servers initialized successfully (email MCP active, browser MCP may be limited)
+2026-02-13 00:08:08,600 - INFO - Processing item: TEST_FILE_002.md
+2026-02-13 00:08:08,616 - INFO - Executing skill: Manage_Tasks with params: {'task_file': 'AI_Employee_Vault\\Needs_Action\\TEST_FILE_002.md', 'destination': 'done'}
+2026-02-13 00:08:08,616 - INFO - Calling Gemini API with prompt: 
+                Manage this task: {'task_file': 'AI_Employee_Vault\\Needs_Action\\TEST_FILE_002.md'...
+2026-02-13 00:08:09,603 - ERROR - Gemini API call failed: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-13 00:08:09,605 - INFO - Dashboard updated with activity: Executed skill: Manage_Tasks at 00:08:09
+2026-02-13 00:08:09,622 - INFO - Item processed and moved to Done: TEST_FILE_002.md
+2026-02-13 00:08:09,635 - INFO - Dashboard updated with file info: TEST_FILE_002.md
+2026-02-13 00:08:09,636 - INFO - Orchestrator cycle completed
+2026-02-13 00:09:35,733 - INFO - Successfully initialized model: gemini-1.5-flash
+2026-02-13 00:09:35,733 - INFO - Gemini Wrapper initialized successfully
+2026-02-13 00:09:35,734 - INFO - AI Employee Orchestrator initialized
+2026-02-13 00:09:35,734 - INFO - Starting continuous orchestrator (interval: 30s)
+2026-02-13 00:09:35,735 - INFO - Starting orchestrator cycle
+2026-02-13 00:09:35,844 - INFO - Initializing Email MCP Server
+2026-02-13 00:09:35,848 - INFO - Initializing Browser MCP Server
+2026-02-13 00:09:36,832 - INFO - MCP servers initialized successfully (email MCP active, browser MCP may be limited)
+2026-02-13 00:09:36,834 - INFO - Moved inbox item to Needs_Action: 33.md
+2026-02-13 00:09:36,834 - INFO - Orchestrator cycle completed
+2026-02-13 00:10:06,835 - INFO - Starting orchestrator cycle
+2026-02-13 00:10:06,836 - INFO - Processing item: 33.md
+2026-02-13 00:10:06,839 - INFO - Executing skill: Manage_Tasks with params: {'task_file': 'AI_Employee_Vault\\Needs_Action\\33.md', 'destination': 'done'}
+2026-02-13 00:10:06,839 - INFO - Calling Gemini API with prompt: 
+                Manage this task: {'task_file': 'AI_Employee_Vault\\Needs_Action\\33.md', 'destinat...
+2026-02-13 00:10:07,960 - ERROR - Gemini API call failed: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-13 00:10:07,961 - INFO - Dashboard updated with activity: Executed skill: Manage_Tasks at 00:10:07
+2026-02-13 00:10:07,982 - INFO - Item processed and moved to Done: 33.md
+2026-02-13 00:10:07,996 - INFO - Dashboard updated with file info: 33.md
+2026-02-13 00:10:07,997 - INFO - Orchestrator cycle completed
+2026-02-13 00:10:37,998 - INFO - Starting orchestrator cycle
+2026-02-13 00:10:38,001 - INFO - Orchestrator cycle completed
+2026-02-13 00:12:51,336 - INFO - Successfully initialized model: gemini-1.5-flash
+2026-02-13 00:12:51,336 - INFO - Gemini Wrapper initialized successfully
+2026-02-13 00:12:51,337 - INFO - AI Employee Orchestrator initialized
+2026-02-13 00:14:06,720 - INFO - Successfully initialized model: gemini-1.5-flash
+2026-02-13 00:14:06,721 - INFO - Gemini Wrapper initialized successfully
+2026-02-13 00:14:06,721 - INFO - AI Employee Orchestrator initialized
+2026-02-13 00:14:06,722 - INFO - Starting continuous orchestrator (interval: 30s)
+2026-02-13 00:14:06,722 - INFO - Starting orchestrator cycle
+2026-02-13 00:14:06,832 - INFO - Initializing Email MCP Server
+2026-02-13 00:14:06,835 - INFO - Initializing Browser MCP Server
+2026-02-13 00:14:07,777 - INFO - MCP servers initialized successfully (email MCP active, browser MCP may be limited)
+2026-02-13 00:14:07,778 - INFO - Moved inbox item to Needs_Action: 34.md
+2026-02-13 00:14:07,778 - INFO - Orchestrator cycle completed
+2026-02-13 00:14:37,779 - INFO - Starting orchestrator cycle
+2026-02-13 00:14:37,784 - INFO - Processing item: 34.md
+2026-02-13 00:14:37,798 - INFO - Executing skill: Manage_Tasks with params: {'task_file': 'AI_Employee_Vault\\Needs_Action\\34.md', 'destination': 'done'}
+2026-02-13 00:14:37,799 - INFO - Calling Gemini API with prompt: 
+                Manage this task: {'task_file': 'AI_Employee_Vault\\Needs_Action\\34.md', 'destinat...
+2026-02-13 00:14:38,840 - ERROR - Gemini API call failed: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-13 00:14:38,861 - INFO - Dashboard updated with activity: Executed skill: Manage_Tasks at 00:14:38
+2026-02-13 00:14:38,876 - INFO - Item processed and moved to Done: 34.md
+2026-02-13 00:14:38,889 - INFO - Dashboard updated with file info: 34.md
+2026-02-13 00:14:38,890 - INFO - Orchestrator cycle completed
+2026-02-13 00:15:08,891 - INFO - Starting orchestrator cycle
+2026-02-13 00:15:08,892 - INFO - Orchestrator cycle completed
+2026-02-13 00:15:38,894 - INFO - Starting orchestrator cycle
+2026-02-13 00:15:38,895 - INFO - Orchestrator cycle completed
+2026-02-13 00:16:08,905 - INFO - Starting orchestrator cycle
+2026-02-13 00:16:08,906 - INFO - Orchestrator cycle completed
+2026-02-13 00:17:42,020 - INFO - Successfully initialized model: gemini-1.5-flash
+2026-02-13 00:17:42,020 - INFO - Gemini Wrapper initialized successfully
+2026-02-13 00:17:42,020 - INFO - AI Employee Orchestrator initialized
+2026-02-13 00:17:42,021 - INFO - Starting orchestrator cycle
+2026-02-13 00:17:42,134 - INFO - Initializing Email MCP Server
+2026-02-13 00:17:42,137 - INFO - Initializing Browser MCP Server
+2026-02-13 00:17:43,243 - INFO - MCP servers initialized successfully (email MCP active, browser MCP may be limited)
+2026-02-13 00:17:43,244 - INFO - Moved inbox item to Needs_Action: DETAILED_TEST_FILE.md
+2026-02-13 00:17:43,244 - INFO - Orchestrator cycle completed
+2026-02-13 00:17:54,114 - INFO - Successfully initialized model: gemini-1.5-flash
+2026-02-13 00:17:54,114 - INFO - Gemini Wrapper initialized successfully
+2026-02-13 00:17:54,114 - INFO - AI Employee Orchestrator initialized
+2026-02-13 00:17:54,115 - INFO - Starting orchestrator cycle
+2026-02-13 00:17:54,223 - INFO - Initializing Email MCP Server
+2026-02-13 00:17:54,227 - INFO - Initializing Browser MCP Server
+2026-02-13 00:17:55,274 - INFO - MCP servers initialized successfully (email MCP active, browser MCP may be limited)
+2026-02-13 00:17:55,274 - INFO - Processing item: DETAILED_TEST_FILE.md
+2026-02-13 00:17:55,288 - INFO - Executing skill: Manage_Tasks with params: {'task_file': 'AI_Employee_Vault\\Needs_Action\\DETAILED_TEST_FILE.md', 'destination': 'done'}
+2026-02-13 00:17:55,288 - INFO - Calling Gemini API with prompt: 
+                Manage this task: {'task_file': 'AI_Employee_Vault\\Needs_Action\\DETAILED_TEST_FIL...
+2026-02-13 00:17:56,298 - ERROR - Gemini API call failed: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-13 00:17:56,300 - INFO - Dashboard updated with activity: Executed skill: Manage_Tasks at 00:17:56
+2026-02-13 00:17:56,324 - INFO - Item processed and moved to Done: DETAILED_TEST_FILE.md
+2026-02-13 00:17:56,336 - INFO - Dashboard updated with file info: DETAILED_TEST_FILE.md
+2026-02-13 00:17:56,337 - INFO - Orchestrator cycle completed
+2026-02-13 00:18:26,855 - INFO - Successfully initialized model: gemini-1.5-flash
+2026-02-13 00:18:26,856 - INFO - Gemini Wrapper initialized successfully
+2026-02-13 00:18:26,856 - INFO - AI Employee Orchestrator initialized
+2026-02-13 00:18:47,496 - INFO - Successfully initialized model: gemini-1.5-flash
+2026-02-13 00:18:47,496 - INFO - Gemini Wrapper initialized successfully
+2026-02-13 00:18:47,497 - INFO - AI Employee Orchestrator initialized
+2026-02-13 00:18:47,497 - INFO - Starting orchestrator cycle
+2026-02-13 00:18:47,622 - INFO - Initializing Email MCP Server
+2026-02-13 00:18:47,626 - INFO - Initializing Browser MCP Server
+2026-02-13 00:18:48,801 - INFO - MCP servers initialized successfully (email MCP active, browser MCP may be limited)
+2026-02-13 00:18:48,803 - INFO - Moved inbox item to Needs_Action: FINAL_TEST_FILE.md
+2026-02-13 00:18:48,803 - INFO - Orchestrator cycle completed
+2026-02-13 00:19:05,472 - INFO - Successfully initialized model: gemini-1.5-flash
+2026-02-13 00:19:05,473 - INFO - Gemini Wrapper initialized successfully
+2026-02-13 00:19:05,473 - INFO - AI Employee Orchestrator initialized
+2026-02-13 00:19:05,473 - INFO - Starting orchestrator cycle
+2026-02-13 00:19:05,604 - INFO - Initializing Email MCP Server
+2026-02-13 00:19:05,608 - INFO - Initializing Browser MCP Server
+2026-02-13 00:19:06,770 - INFO - MCP servers initialized successfully (email MCP active, browser MCP may be limited)
+2026-02-13 00:19:06,770 - INFO - Processing item: FINAL_TEST_FILE.md
+2026-02-13 00:19:06,804 - INFO - Executing skill: Manage_Tasks with params: {'task_file': 'AI_Employee_Vault\\Needs_Action\\FINAL_TEST_FILE.md', 'destination': 'done'}
+2026-02-13 00:19:06,805 - INFO - Calling Gemini API with prompt: 
+                Manage this task: {'task_file': 'AI_Employee_Vault\\Needs_Action\\FINAL_TEST_FILE.m...
+2026-02-13 00:19:08,048 - ERROR - Gemini API call failed: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-13 00:19:08,049 - INFO - Dashboard updated with activity: Executed skill: Manage_Tasks at 00:19:08
+2026-02-13 00:19:08,069 - INFO - Item processed and moved to Done: FINAL_TEST_FILE.md
+2026-02-13 00:19:08,088 - INFO - Dashboard updated with file info: FINAL_TEST_FILE.md
+2026-02-13 00:19:08,089 - INFO - Orchestrator cycle completed
+2026-02-13 00:21:14,353 - INFO - Successfully initialized model: gemini-1.5-flash
+2026-02-13 00:21:14,353 - INFO - Gemini Wrapper initialized successfully
+2026-02-13 00:21:14,353 - INFO - AI Employee Orchestrator initialized
+2026-02-13 00:21:14,354 - INFO - Starting orchestrator cycle
+2026-02-13 00:21:14,493 - INFO - Initializing Email MCP Server
+2026-02-13 00:21:14,497 - INFO - Initializing Browser MCP Server
+2026-02-13 00:21:15,669 - INFO - MCP servers initialized successfully (email MCP active, browser MCP may be limited)
+2026-02-13 00:21:15,670 - INFO - Moved inbox item to Needs_Action: INBOX_TEST_FILE.md
+2026-02-13 00:21:15,670 - INFO - Orchestrator cycle completed
+2026-02-13 00:21:58,558 - INFO - Successfully initialized model: gemini-1.5-flash
+2026-02-13 00:21:58,559 - INFO - Gemini Wrapper initialized successfully
+2026-02-13 00:21:58,559 - INFO - AI Employee Orchestrator initialized
+2026-02-13 00:21:58,559 - INFO - Starting orchestrator cycle
+2026-02-13 00:21:58,691 - INFO - Initializing Email MCP Server
+2026-02-13 00:21:58,695 - INFO - Initializing Browser MCP Server
+2026-02-13 00:21:59,896 - INFO - MCP servers initialized successfully (email MCP active, browser MCP may be limited)
+2026-02-13 00:21:59,896 - INFO - Processing item: INBOX_TEST_FILE.md
+2026-02-13 00:21:59,917 - INFO - Executing skill: Manage_Tasks with params: {'task_file': 'AI_Employee_Vault\\Needs_Action\\INBOX_TEST_FILE.md', 'destination': 'done'}
+2026-02-13 00:21:59,917 - INFO - Calling Gemini API with prompt: 
+                Manage this task: {'task_file': 'AI_Employee_Vault\\Needs_Action\\INBOX_TEST_FILE.m...
+2026-02-13 00:22:01,218 - ERROR - Gemini API call failed: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-13 00:22:01,220 - INFO - Dashboard updated with activity: Executed skill: Manage_Tasks at 00:22:01
+2026-02-13 00:22:01,246 - INFO - Item processed and moved to Done: INBOX_TEST_FILE.md
+2026-02-13 00:22:01,252 - INFO - Dashboard updated with file info: INBOX_TEST_FILE.md
+2026-02-13 00:22:01,252 - INFO - Orchestrator cycle completed
+2026-02-13 00:23:38,276 - INFO - Successfully initialized model: gemini-1.5-flash
+2026-02-13 00:23:38,276 - INFO - Gemini Wrapper initialized successfully
+2026-02-13 00:23:38,277 - INFO - AI Employee Orchestrator initialized
+2026-02-13 00:23:38,278 - INFO - Starting continuous orchestrator (interval: 30s)
+2026-02-13 00:23:38,278 - INFO - Starting orchestrator cycle
+2026-02-13 00:23:38,427 - INFO - Initializing Email MCP Server
+2026-02-13 00:23:38,432 - INFO - Initializing Browser MCP Server
+2026-02-13 00:23:39,836 - INFO - MCP servers initialized successfully (email MCP active, browser MCP may be limited)
+2026-02-13 00:23:39,838 - INFO - Moved inbox item to Needs_Action: 35.md
+2026-02-13 00:23:39,838 - INFO - Orchestrator cycle completed
+2026-02-13 00:24:09,839 - INFO - Starting orchestrator cycle
+2026-02-13 00:24:09,840 - INFO - Processing item: 35.md
+2026-02-13 00:24:09,845 - INFO - Executing skill: Manage_Tasks with params: {'task_file': 'AI_Employee_Vault\\Needs_Action\\35.md', 'destination': 'done'}
+2026-02-13 00:24:09,846 - INFO - Calling Gemini API with prompt: 
+                Manage this task: {'task_file': 'AI_Employee_Vault\\Needs_Action\\35.md', 'destinat...
+2026-02-13 00:24:10,946 - ERROR - Gemini API call failed: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-13 00:24:10,949 - INFO - Dashboard updated with activity: Executed skill: Manage_Tasks at 00:24:10
+2026-02-13 00:24:10,978 - INFO - Item processed and moved to Done: 35.md
+2026-02-13 00:24:10,986 - INFO - Dashboard updated with file info: 35.md
+2026-02-13 00:24:10,987 - INFO - Orchestrator cycle completed
+2026-02-13 00:24:40,988 - INFO - Starting orchestrator cycle
+2026-02-13 00:24:40,990 - INFO - Orchestrator cycle completed
+2026-02-13 00:25:10,992 - INFO - Starting orchestrator cycle
+2026-02-13 00:25:10,997 - INFO - Orchestrator cycle completed
+2026-02-13 00:25:40,999 - INFO - Starting orchestrator cycle
+2026-02-13 00:25:41,003 - INFO - Orchestrator cycle completed
+2026-02-13 00:26:11,005 - INFO - Starting orchestrator cycle
+2026-02-13 00:26:11,009 - INFO - Orchestrator cycle completed
+2026-02-13 00:26:41,010 - INFO - Starting orchestrator cycle
+2026-02-13 00:26:41,012 - INFO - Orchestrator cycle completed
+2026-02-13 00:27:11,013 - INFO - Starting orchestrator cycle
+2026-02-13 00:27:11,017 - INFO - Orchestrator cycle completed
+2026-02-13 00:27:41,018 - INFO - Starting orchestrator cycle
+2026-02-13 00:27:41,023 - INFO - Orchestrator cycle completed
+2026-02-13 00:28:11,024 - INFO - Starting orchestrator cycle
+2026-02-13 00:28:11,026 - INFO - Orchestrator cycle completed
+2026-02-13 00:28:41,027 - INFO - Starting orchestrator cycle
+2026-02-13 00:28:41,032 - INFO - Orchestrator cycle completed
+2026-02-13 00:29:11,034 - INFO - Starting orchestrator cycle
+2026-02-13 00:29:11,035 - INFO - Orchestrator cycle completed
+2026-02-13 02:48:38,801 - INFO - Successfully initialized model: gemini-1.5-flash
+2026-02-13 02:48:38,842 - INFO - Gemini Wrapper initialized successfully
+2026-02-13 02:48:38,843 - INFO - AI Employee Orchestrator initialized
+2026-02-13 02:48:38,844 - INFO - Starting continuous orchestrator (interval: 30s)
+2026-02-13 02:48:38,844 - INFO - Starting orchestrator cycle
+2026-02-13 02:48:39,220 - INFO - Initializing Email MCP Server
+2026-02-13 02:48:39,302 - INFO - Initializing Browser MCP Server
+2026-02-13 02:48:51,936 - INFO - MCP servers initialized successfully (email MCP active, browser MCP may be limited)
+2026-02-13 02:48:51,937 - INFO - Processing item: EMAIL_19bab972d0ad42d1_ubuntu_password.md
+2026-02-13 02:48:52,050 - INFO - Created email response plan: PLAN_EMAIL_1770932931_EMAIL_19bab972d0ad42d1_ubuntu_password.md
+2026-02-13 02:48:52,052 - INFO - Email requires approval: EMAIL_APPROVAL_EMAIL_19bab972d0ad42d1_ubuntu_password.md
+2026-02-13 02:48:52,053 - INFO - Processing item: EMAIL_19bad130711d2b91_Latest_Accounts_Software_Jan_2026.md
+2026-02-13 02:48:52,122 - INFO - Executing skill: Manage_Tasks with params: {'task_file': 'AI_Employee_Vault\\Needs_Action\\EMAIL_19bad130711d2b91_Latest_Accounts_Software_Jan_2026.md', 'destination': 'done'}
+2026-02-13 02:48:52,122 - INFO - Calling Gemini API with prompt: 
+                Manage this task: {'task_file': 'AI_Employee_Vault\\Needs_Action\\EMAIL_19bad130711...
+2026-02-13 02:48:53,558 - ERROR - Gemini API call failed: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-13 02:48:53,678 - INFO - Dashboard updated with activity: Executed skill: Manage_Tasks at 02:48:53
+2026-02-13 02:48:53,870 - INFO - Item processed and moved to Done: EMAIL_19bad130711d2b91_Latest_Accounts_Software_Jan_2026.md
+2026-02-13 02:48:53,893 - INFO - Dashboard updated with file info: EMAIL_19bad130711d2b91_Latest_Accounts_Software_Jan_2026.md
+2026-02-13 02:48:53,895 - INFO - Processing item: EMAIL_19be1074040b2f77_Security_alert.md
+2026-02-13 02:48:53,945 - INFO - Created email response plan: PLAN_EMAIL_1770932933_EMAIL_19be1074040b2f77_Security_alert.md
+2026-02-13 02:48:53,946 - INFO - Email requires approval: EMAIL_APPROVAL_EMAIL_19be1074040b2f77_Security_alert.md
+2026-02-13 02:48:53,946 - INFO - Processing item: EMAIL_19bfb4db9013802a_Security_alert.md
+2026-02-13 02:48:53,995 - INFO - Created email response plan: PLAN_EMAIL_1770932933_EMAIL_19bfb4db9013802a_Security_alert.md
+2026-02-13 02:48:53,996 - INFO - Email requires approval: EMAIL_APPROVAL_EMAIL_19bfb4db9013802a_Security_alert.md
+2026-02-13 02:48:54,228 - INFO - Orchestrator cycle completed
+2026-02-13 02:49:24,229 - INFO - Starting orchestrator cycle
+2026-02-13 02:49:24,231 - INFO - Orchestrator cycle completed
+2026-02-13 02:49:54,231 - INFO - Starting orchestrator cycle
+2026-02-13 02:49:54,234 - INFO - Orchestrator cycle completed
+2026-02-13 02:50:24,237 - INFO - Starting orchestrator cycle
+2026-02-13 02:50:24,238 - INFO - Orchestrator cycle completed
+2026-02-13 02:50:54,238 - INFO - Starting orchestrator cycle
+2026-02-13 02:50:54,240 - INFO - Orchestrator cycle completed
+2026-02-13 02:51:24,242 - INFO - Starting orchestrator cycle
+2026-02-13 02:51:24,245 - INFO - Orchestrator cycle completed
+2026-02-13 18:11:34,859 - INFO - Successfully initialized model: gemini-1.5-flash
+2026-02-13 18:11:34,860 - INFO - Gemini Wrapper initialized successfully
+2026-02-13 18:11:34,861 - INFO - AI Employee Orchestrator initialized
+2026-02-13 18:11:34,862 - INFO - Starting continuous orchestrator (interval: 30s)
+2026-02-13 18:11:34,863 - INFO - Starting orchestrator cycle
+2026-02-13 18:11:35,205 - INFO - Initializing Email MCP Server
+2026-02-13 18:11:35,233 - INFO - Initializing Browser MCP Server
+2026-02-13 18:11:40,338 - INFO - MCP servers initialized successfully (email MCP active, browser MCP may be limited)
+2026-02-13 18:11:40,342 - INFO - Moved inbox item to Needs_Action: 36.md
+2026-02-13 18:11:40,342 - INFO - Orchestrator cycle completed
+2026-02-13 18:12:10,343 - INFO - Starting orchestrator cycle
+2026-02-13 18:12:10,346 - INFO - Processing item: 36.md
+2026-02-13 18:12:10,366 - INFO - Executing skill: Manage_Tasks with params: {'task_file': 'AI_Employee_Vault\\Needs_Action\\36.md', 'destination': 'done'}
+2026-02-13 18:12:10,371 - INFO - Calling Gemini API with prompt: 
+                Manage this task: {'task_file': 'AI_Employee_Vault\\Needs_Action\\36.md', 'destinat...
+2026-02-13 18:12:26,550 - ERROR - Gemini API call failed: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-13 18:12:26,558 - INFO - Dashboard updated with activity: Executed skill: Manage_Tasks at 18:12:26
+2026-02-13 18:12:26,716 - INFO - Item processed and moved to Done: 36.md
+2026-02-13 18:12:26,725 - INFO - Dashboard updated with file info: 36.md
+2026-02-13 18:12:26,726 - INFO - Orchestrator cycle completed
+2026-02-13 18:12:56,727 - INFO - Starting orchestrator cycle
+2026-02-13 18:12:56,733 - INFO - Orchestrator cycle completed
+2026-02-13 18:13:26,738 - INFO - Starting orchestrator cycle
+2026-02-13 18:13:26,747 - INFO - Orchestrator cycle completed
+2026-02-13 18:13:56,751 - INFO - Starting orchestrator cycle
+2026-02-13 18:13:56,761 - INFO - Orchestrator cycle completed
+2026-02-13 18:14:26,764 - INFO - Starting orchestrator cycle
+2026-02-13 18:14:26,767 - INFO - Orchestrator cycle completed
+2026-02-13 18:14:56,768 - INFO - Starting orchestrator cycle
+2026-02-13 18:14:56,774 - INFO - Orchestrator cycle completed
+2026-02-13 18:15:26,784 - INFO - Starting orchestrator cycle
+2026-02-13 18:15:26,786 - INFO - Orchestrator cycle completed
+2026-02-13 18:15:56,787 - INFO - Starting orchestrator cycle
+2026-02-13 18:15:56,789 - INFO - Orchestrator cycle completed
+2026-02-13 18:16:26,790 - INFO - Starting orchestrator cycle
+2026-02-13 18:16:26,792 - INFO - Orchestrator cycle completed
+2026-02-13 18:16:31,639 - INFO - Keyboard interrupt received, stopping orchestrator
+2026-02-13 18:16:31,646 - INFO - Orchestrator stopped

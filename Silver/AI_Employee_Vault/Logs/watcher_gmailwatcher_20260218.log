@@ -1,0 +1,274 @@
+2026-02-18 11:53:54,913 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-18 11:53:55,844 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-18 11:53:59,242 - GmailWatcher - INFO - Found 4 new important emails
+2026-02-18 11:53:59,244 - GmailWatcher - INFO - Created action file for email: EMAIL_19bfb4db9013802a_Security_alert.md
+2026-02-18 11:53:59,245 - GmailWatcher - INFO - Created action file for email: EMAIL_19be1074040b2f77_Security_alert.md
+2026-02-18 11:53:59,247 - GmailWatcher - INFO - Created action file for email: EMAIL_19bad130711d2b91_Latest_Accounts_Software_Jan_2026.md
+2026-02-18 11:53:59,292 - GmailWatcher - INFO - Created action file for email: EMAIL_19bab972d0ad42d1_ubuntu_password.md
+2026-02-18 11:54:33,899 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-18 11:54:35,273 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-18 11:54:39,324 - GmailWatcher - INFO - Found 4 new important emails
+2026-02-18 11:54:39,325 - GmailWatcher - INFO - Created action file for email: EMAIL_19bfb4db9013802a_Security_alert.md
+2026-02-18 11:54:39,327 - GmailWatcher - INFO - Created action file for email: EMAIL_19be1074040b2f77_Security_alert.md
+2026-02-18 11:54:39,329 - GmailWatcher - INFO - Created action file for email: EMAIL_19bad130711d2b91_Latest_Accounts_Software_Jan_2026.md
+2026-02-18 11:54:39,331 - GmailWatcher - INFO - Created action file for email: EMAIL_19bab972d0ad42d1_ubuntu_password.md
+2026-02-18 12:15:30,471 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-18 12:15:31,789 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-18 12:15:34,947 - GmailWatcher - INFO - Found 4 new important emails
+2026-02-18 12:15:34,949 - GmailWatcher - INFO - Created action file for email: EMAIL_19bfb4db9013802a_Security_alert.md
+2026-02-18 12:15:34,952 - GmailWatcher - INFO - Created action file for email: EMAIL_19be1074040b2f77_Security_alert.md
+2026-02-18 12:15:34,953 - GmailWatcher - INFO - Created action file for email: EMAIL_19bad130711d2b91_Latest_Accounts_Software_Jan_2026.md
+2026-02-18 12:15:34,956 - GmailWatcher - INFO - Created action file for email: EMAIL_19bab972d0ad42d1_ubuntu_password.md
+2026-02-18 12:27:02,427 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-18 12:27:02,437 - GmailWatcher - INFO - Starting GmailWatcher
+2026-02-18 12:27:03,535 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-18 12:27:06,726 - GmailWatcher - INFO - Found 4 new important emails
+2026-02-18 12:27:06,728 - GmailWatcher - INFO - Created action file for email: EMAIL_19bfb4db9013802a_Security_alert.md
+2026-02-18 12:27:06,730 - GmailWatcher - INFO - Created action file for email: EMAIL_19be1074040b2f77_Security_alert.md
+2026-02-18 12:27:06,733 - GmailWatcher - INFO - Created action file for email: EMAIL_19bad130711d2b91_Latest_Accounts_Software_Jan_2026.md
+2026-02-18 12:27:06,736 - GmailWatcher - INFO - Created action file for email: EMAIL_19bab972d0ad42d1_ubuntu_password.md
+2026-02-18 12:27:06,737 - GmailWatcher - INFO - Processed 4 new items
+2026-02-18 12:29:07,106 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 12:31:07,548 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 12:33:07,969 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 12:35:08,349 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 12:37:08,712 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 12:39:09,065 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 12:41:09,548 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 12:43:09,973 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 12:45:10,392 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 12:47:10,755 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 12:49:11,114 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 12:51:11,553 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 12:53:11,977 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 12:55:12,397 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 12:57:12,772 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 12:59:13,237 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 13:01:13,662 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 13:03:14,077 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 13:05:14,502 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 13:07:14,954 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 13:09:15,325 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 13:11:15,762 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 13:13:16,599 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 13:15:17,017 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 13:17:17,438 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 13:19:17,858 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 13:21:18,278 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 13:23:18,699 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 13:25:19,631 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 13:27:20,055 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 13:29:20,782 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 13:31:21,205 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 13:33:21,623 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 13:35:22,046 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 13:37:22,465 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 13:39:19,728 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 13:41:20,150 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 13:43:20,674 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 14:13:23,007 - GmailWatcher - ERROR - Error checking Gmail: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-02-18 14:15:23,734 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 14:17:24,126 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 14:19:24,523 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 14:21:25,150 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 14:23:26,073 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 14:25:26,530 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 14:27:17,411 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-18 14:27:18,587 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-18 14:27:21,814 - GmailWatcher - INFO - Found 4 new important emails
+2026-02-18 14:27:26,939 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 14:28:15,500 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-18 14:28:16,837 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-18 14:28:31,977 - GmailWatcher - INFO - Found 29 new important emails
+2026-02-18 14:29:27,290 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 14:29:35,897 - GmailWatcher - INFO - Stopping GmailWatcher due to keyboard interrupt
+2026-02-18 14:52:24,545 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-18 14:52:24,556 - GmailWatcher - INFO - Starting GmailWatcher
+2026-02-18 14:52:25,416 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-18 14:52:37,907 - GmailWatcher - INFO - Found 29 new important emails
+2026-02-18 14:52:37,908 - GmailWatcher - INFO - Created action file for email: EMAIL_19c6fa5596127143_Send_me_invoice_1500_Rupees.md
+2026-02-18 14:52:37,939 - GmailWatcher - INFO - Created action file for email: EMAIL_19c6637ce0e7db2e_Ready_AI_For_Everyone.md
+2026-02-18 14:52:37,941 - GmailWatcher - ERROR - Error in GmailWatcher: 'charmap' codec can't encode character '\U0001f389' in position 104: character maps to <undefined>
+2026-02-18 14:54:38,327 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 14:55:43,626 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-18 14:55:44,529 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-18 14:55:58,024 - GmailWatcher - INFO - Found 29 new important emails
+2026-02-18 14:56:01,769 - GmailWatcher - INFO - Stopping GmailWatcher due to keyboard interrupt
+2026-02-18 14:57:38,613 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-18 14:57:38,627 - GmailWatcher - INFO - Starting GmailWatcher
+2026-02-18 14:57:39,500 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-18 14:57:52,313 - GmailWatcher - INFO - Found 29 new important emails
+2026-02-18 14:57:52,316 - GmailWatcher - INFO - Created action file for email: EMAIL_19c6fa5596127143_Send_me_invoice_1500_Rupees.md
+2026-02-18 14:57:52,319 - GmailWatcher - INFO - Created action file for email: EMAIL_19c6637ce0e7db2e_Ready_AI_For_Everyone.md
+2026-02-18 14:57:52,321 - GmailWatcher - INFO - Created action file for email: EMAIL_19c57da77f2186c0___This_weekend_only_40_off_Coursera_Plus.md
+2026-02-18 14:57:52,323 - GmailWatcher - INFO - Created action file for email: EMAIL_19c538d3ac719925_Welcome_to_your_Google_Developer_Profile.md
+2026-02-18 14:57:52,324 - GmailWatcher - INFO - Created action file for email: EMAIL_19c52b0253aa24ef__Supercharge_your_Power_BI_skills_with_Microsoft.md
+2026-02-18 14:57:52,326 - GmailWatcher - INFO - Created action file for email: EMAIL_19c4353243eba0a8_Ready_AI_For_Everyone.md
+2026-02-18 14:57:52,328 - GmailWatcher - INFO - Created action file for email: EMAIL_19c2e9bf5348e60a_New_Microsoft_Generative_AI_Certificate.md
+2026-02-18 14:57:52,331 - GmailWatcher - INFO - Created action file for email: EMAIL_19c1118cba5209b5_Earn_your_degree_online_from_leading_universities.md
+2026-02-18 14:57:52,332 - GmailWatcher - INFO - Created action file for email: EMAIL_19c09dcc0cb097c2__Final_days_to_save_50_and_gain_high-income_skills.md
+2026-02-18 14:57:52,334 - GmailWatcher - INFO - Created action file for email: EMAIL_19c01a593678dae4_Build_your_skills_expand_your_horizons.md
+2026-02-18 14:57:52,336 - GmailWatcher - INFO - Created action file for email: EMAIL_19bfb4db9013802a_Security_alert.md
+2026-02-18 14:57:52,338 - GmailWatcher - INFO - Created action file for email: EMAIL_19bf758a0dfc77f9_Learn_from_Google_IBM_Meta_and_more.md
+2026-02-18 14:57:52,340 - GmailWatcher - INFO - Created action file for email: EMAIL_19bed0bc6b3e5d98_These_programs_are_just_for_you.md
+2026-02-18 14:57:52,341 - GmailWatcher - INFO - Created action file for email: EMAIL_19be1074040b2f77_Security_alert.md
+2026-02-18 14:57:52,342 - GmailWatcher - INFO - Created action file for email: EMAIL_19bdd984847942a9_Your_personalized_recommendations_are_ready.md
+2026-02-18 14:57:52,344 - GmailWatcher - INFO - Created action file for email: EMAIL_19bdd0067b0b3a7e_Oracle_Password.md
+2026-02-18 14:57:52,345 - GmailWatcher - INFO - Created action file for email: EMAIL_19bcae56375f878d_Embedding_and_Multi-modal_models.md
+2026-02-18 14:57:52,346 - GmailWatcher - INFO - Created action file for email: EMAIL_19bc5bf0818e4147_Tool_calling_that_just_works.md
+2026-02-18 14:57:52,348 - GmailWatcher - INFO - Created action file for email: EMAIL_19bc098a03ca90b0_Comparing_different_models_with_the_same_prompt.md
+2026-02-18 14:57:52,350 - GmailWatcher - INFO - Created action file for email: EMAIL_19bbeb18799c82fc_Interested_in_becoming_a_digital_marketer.md
+2026-02-18 14:57:52,351 - GmailWatcher - INFO - Created action file for email: EMAIL_19bbb723c3bd685a_How_does_OpenRouter_pricing_work.md
+2026-02-18 14:57:52,353 - GmailWatcher - INFO - Created action file for email: EMAIL_19bb64bd9b12d9d0_Protecting_your_data_logging_and_training_policies.md
+2026-02-18 14:57:52,354 - GmailWatcher - INFO - Created action file for email: EMAIL_19bb1256ce10a365_Uptime_optimization_at_no_extra_cost.md
+2026-02-18 14:57:52,356 - GmailWatcher - INFO - Created action file for email: EMAIL_19baf3e123bd6520_Try_Coursera_Plus_for_free.md
+2026-02-18 14:57:52,357 - GmailWatcher - INFO - Created action file for email: EMAIL_19bad130711d2b91_Latest_Accounts_Software_Jan_2026.md
+2026-02-18 14:57:52,358 - GmailWatcher - INFO - Created action file for email: EMAIL_19babff0bfa9d021_Welcome_to_OpenRouter.md
+2026-02-18 14:57:52,359 - GmailWatcher - INFO - Created action file for email: EMAIL_19bab972d0ad42d1_ubuntu_password.md
+2026-02-18 14:57:52,361 - GmailWatcher - INFO - Created action file for email: EMAIL_19b9fcaa3bb87a34_Finish_a_course_in_just_8_hours.md
+2026-02-18 14:57:52,363 - GmailWatcher - INFO - Created action file for email: EMAIL_19b957d2c822a30f_Courses_you_can_complete_in_8_hours_or_less.md
+2026-02-18 14:57:52,364 - GmailWatcher - INFO - Processed 29 new items
+2026-02-18 14:59:52,713 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 15:01:53,077 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 15:03:53,444 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 15:05:53,810 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 15:07:54,501 - GmailWatcher - INFO - Found 1 new important emails
+2026-02-18 15:07:54,533 - GmailWatcher - INFO - Created action file for email: EMAIL_19c70383ea903260_Urgent_Invoice_Required_for_Rs_2000.md
+2026-02-18 15:07:54,536 - GmailWatcher - INFO - Processed 1 new items
+2026-02-18 15:09:54,911 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 15:11:55,276 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 15:13:34,826 - GmailWatcher - INFO - Stopping GmailWatcher due to keyboard interrupt
+2026-02-18 15:21:22,160 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-18 15:21:22,177 - GmailWatcher - INFO - Starting GmailWatcher
+2026-02-18 15:21:23,343 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-18 15:21:36,424 - GmailWatcher - INFO - Found 30 new important emails
+2026-02-18 15:21:36,431 - GmailWatcher - INFO - Created action file for email: EMAIL_19c70383ea903260_Urgent_Invoice_Required_for_Rs_2000.md
+2026-02-18 15:21:36,442 - GmailWatcher - INFO - Created action file for email: EMAIL_19c6fa5596127143_Send_me_invoice_1500_Rupees.md
+2026-02-18 15:21:36,454 - GmailWatcher - INFO - Created action file for email: EMAIL_19c6637ce0e7db2e_Ready_AI_For_Everyone.md
+2026-02-18 15:21:36,461 - GmailWatcher - INFO - Created action file for email: EMAIL_19c57da77f2186c0___This_weekend_only_40_off_Coursera_Plus.md
+2026-02-18 15:21:36,464 - GmailWatcher - INFO - Created action file for email: EMAIL_19c538d3ac719925_Welcome_to_your_Google_Developer_Profile.md
+2026-02-18 15:21:36,467 - GmailWatcher - INFO - Created action file for email: EMAIL_19c52b0253aa24ef__Supercharge_your_Power_BI_skills_with_Microsoft.md
+2026-02-18 15:21:36,490 - GmailWatcher - INFO - Created action file for email: EMAIL_19c4353243eba0a8_Ready_AI_For_Everyone.md
+2026-02-18 15:21:36,492 - GmailWatcher - INFO - Created action file for email: EMAIL_19c2e9bf5348e60a_New_Microsoft_Generative_AI_Certificate.md
+2026-02-18 15:21:36,495 - GmailWatcher - INFO - Created action file for email: EMAIL_19c1118cba5209b5_Earn_your_degree_online_from_leading_universities.md
+2026-02-18 15:21:36,497 - GmailWatcher - INFO - Created action file for email: EMAIL_19c09dcc0cb097c2__Final_days_to_save_50_and_gain_high-income_skills.md
+2026-02-18 15:21:36,501 - GmailWatcher - INFO - Created action file for email: EMAIL_19c01a593678dae4_Build_your_skills_expand_your_horizons.md
+2026-02-18 15:21:36,503 - GmailWatcher - INFO - Created action file for email: EMAIL_19bfb4db9013802a_Security_alert.md
+2026-02-18 15:21:36,507 - GmailWatcher - INFO - Created action file for email: EMAIL_19bf758a0dfc77f9_Learn_from_Google_IBM_Meta_and_more.md
+2026-02-18 15:21:36,510 - GmailWatcher - INFO - Created action file for email: EMAIL_19bed0bc6b3e5d98_These_programs_are_just_for_you.md
+2026-02-18 15:21:36,512 - GmailWatcher - INFO - Created action file for email: EMAIL_19be1074040b2f77_Security_alert.md
+2026-02-18 15:21:36,518 - GmailWatcher - INFO - Created action file for email: EMAIL_19bdd984847942a9_Your_personalized_recommendations_are_ready.md
+2026-02-18 15:21:36,520 - GmailWatcher - INFO - Created action file for email: EMAIL_19bdd0067b0b3a7e_Oracle_Password.md
+2026-02-18 15:21:36,523 - GmailWatcher - INFO - Created action file for email: EMAIL_19bcae56375f878d_Embedding_and_Multi-modal_models.md
+2026-02-18 15:21:36,526 - GmailWatcher - INFO - Created action file for email: EMAIL_19bc5bf0818e4147_Tool_calling_that_just_works.md
+2026-02-18 15:21:36,528 - GmailWatcher - INFO - Created action file for email: EMAIL_19bc098a03ca90b0_Comparing_different_models_with_the_same_prompt.md
+2026-02-18 15:21:36,533 - GmailWatcher - INFO - Created action file for email: EMAIL_19bbeb18799c82fc_Interested_in_becoming_a_digital_marketer.md
+2026-02-18 15:21:36,535 - GmailWatcher - INFO - Created action file for email: EMAIL_19bbb723c3bd685a_How_does_OpenRouter_pricing_work.md
+2026-02-18 15:21:36,537 - GmailWatcher - INFO - Created action file for email: EMAIL_19bb64bd9b12d9d0_Protecting_your_data_logging_and_training_policies.md
+2026-02-18 15:21:36,539 - GmailWatcher - INFO - Created action file for email: EMAIL_19bb1256ce10a365_Uptime_optimization_at_no_extra_cost.md
+2026-02-18 15:21:36,542 - GmailWatcher - INFO - Created action file for email: EMAIL_19baf3e123bd6520_Try_Coursera_Plus_for_free.md
+2026-02-18 15:21:36,544 - GmailWatcher - INFO - Created action file for email: EMAIL_19bad130711d2b91_Latest_Accounts_Software_Jan_2026.md
+2026-02-18 15:21:36,546 - GmailWatcher - INFO - Created action file for email: EMAIL_19babff0bfa9d021_Welcome_to_OpenRouter.md
+2026-02-18 15:21:36,548 - GmailWatcher - INFO - Created action file for email: EMAIL_19bab972d0ad42d1_ubuntu_password.md
+2026-02-18 15:21:36,550 - GmailWatcher - INFO - Created action file for email: EMAIL_19b9fcaa3bb87a34_Finish_a_course_in_just_8_hours.md
+2026-02-18 15:21:36,553 - GmailWatcher - INFO - Created action file for email: EMAIL_19b957d2c822a30f_Courses_you_can_complete_in_8_hours_or_less.md
+2026-02-18 15:21:36,554 - GmailWatcher - INFO - Processed 30 new items
+2026-02-18 15:23:37,268 - GmailWatcher - INFO - Found 1 new important emails
+2026-02-18 15:23:37,274 - GmailWatcher - INFO - Created action file for email: EMAIL_19c704541daf4d95_Please_send_invoice_for_Rs_5000.md
+2026-02-18 15:23:37,279 - GmailWatcher - INFO - Processed 1 new items
+2026-02-18 15:24:16,868 - GmailWatcher - INFO - Stopping GmailWatcher due to keyboard interrupt
+2026-02-18 16:10:54,750 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-18 16:10:54,776 - GmailWatcher - INFO - Starting GmailWatcher
+2026-02-18 16:10:55,841 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-18 16:11:10,569 - GmailWatcher - INFO - Found 32 new important emails
+2026-02-18 16:11:10,580 - GmailWatcher - INFO - Created action file for email: EMAIL_19c70592734d73b5_2-Step_Verification_turned_on.md
+2026-02-18 16:11:10,587 - GmailWatcher - INFO - Created action file for email: EMAIL_19c704541daf4d95_Please_send_invoice_for_Rs_5000.md
+2026-02-18 16:11:10,593 - GmailWatcher - INFO - Created action file for email: EMAIL_19c70383ea903260_Urgent_Invoice_Required_for_Rs_2000.md
+2026-02-18 16:11:10,598 - GmailWatcher - INFO - Created action file for email: EMAIL_19c6fa5596127143_Send_me_invoice_1500_Rupees.md
+2026-02-18 16:11:10,612 - GmailWatcher - INFO - Created action file for email: EMAIL_19c6637ce0e7db2e_Ready_AI_For_Everyone.md
+2026-02-18 16:11:10,619 - GmailWatcher - INFO - Created action file for email: EMAIL_19c57da77f2186c0___This_weekend_only_40_off_Coursera_Plus.md
+2026-02-18 16:11:10,626 - GmailWatcher - INFO - Created action file for email: EMAIL_19c538d3ac719925_Welcome_to_your_Google_Developer_Profile.md
+2026-02-18 16:11:10,639 - GmailWatcher - INFO - Created action file for email: EMAIL_19c52b0253aa24ef__Supercharge_your_Power_BI_skills_with_Microsoft.md
+2026-02-18 16:11:10,647 - GmailWatcher - INFO - Created action file for email: EMAIL_19c4353243eba0a8_Ready_AI_For_Everyone.md
+2026-02-18 16:11:10,656 - GmailWatcher - INFO - Created action file for email: EMAIL_19c2e9bf5348e60a_New_Microsoft_Generative_AI_Certificate.md
+2026-02-18 16:11:10,660 - GmailWatcher - INFO - Created action file for email: EMAIL_19c1118cba5209b5_Earn_your_degree_online_from_leading_universities.md
+2026-02-18 16:11:10,662 - GmailWatcher - INFO - Created action file for email: EMAIL_19c09dcc0cb097c2__Final_days_to_save_50_and_gain_high-income_skills.md
+2026-02-18 16:11:10,665 - GmailWatcher - INFO - Created action file for email: EMAIL_19c01a593678dae4_Build_your_skills_expand_your_horizons.md
+2026-02-18 16:11:10,668 - GmailWatcher - INFO - Created action file for email: EMAIL_19bfb4db9013802a_Security_alert.md
+2026-02-18 16:11:10,672 - GmailWatcher - INFO - Created action file for email: EMAIL_19bf758a0dfc77f9_Learn_from_Google_IBM_Meta_and_more.md
+2026-02-18 16:11:10,675 - GmailWatcher - INFO - Created action file for email: EMAIL_19bed0bc6b3e5d98_These_programs_are_just_for_you.md
+2026-02-18 16:11:10,676 - GmailWatcher - INFO - Created action file for email: EMAIL_19be1074040b2f77_Security_alert.md
+2026-02-18 16:11:10,679 - GmailWatcher - INFO - Created action file for email: EMAIL_19bdd984847942a9_Your_personalized_recommendations_are_ready.md
+2026-02-18 16:11:10,680 - GmailWatcher - INFO - Created action file for email: EMAIL_19bdd0067b0b3a7e_Oracle_Password.md
+2026-02-18 16:11:10,682 - GmailWatcher - INFO - Created action file for email: EMAIL_19bcae56375f878d_Embedding_and_Multi-modal_models.md
+2026-02-18 16:11:10,683 - GmailWatcher - INFO - Created action file for email: EMAIL_19bc5bf0818e4147_Tool_calling_that_just_works.md
+2026-02-18 16:11:10,685 - GmailWatcher - INFO - Created action file for email: EMAIL_19bc098a03ca90b0_Comparing_different_models_with_the_same_prompt.md
+2026-02-18 16:11:10,688 - GmailWatcher - INFO - Created action file for email: EMAIL_19bbeb18799c82fc_Interested_in_becoming_a_digital_marketer.md
+2026-02-18 16:11:10,690 - GmailWatcher - INFO - Created action file for email: EMAIL_19bbb723c3bd685a_How_does_OpenRouter_pricing_work.md
+2026-02-18 16:11:10,693 - GmailWatcher - INFO - Created action file for email: EMAIL_19bb64bd9b12d9d0_Protecting_your_data_logging_and_training_policies.md
+2026-02-18 16:11:10,694 - GmailWatcher - INFO - Created action file for email: EMAIL_19bb1256ce10a365_Uptime_optimization_at_no_extra_cost.md
+2026-02-18 16:11:10,696 - GmailWatcher - INFO - Created action file for email: EMAIL_19baf3e123bd6520_Try_Coursera_Plus_for_free.md
+2026-02-18 16:11:10,698 - GmailWatcher - INFO - Created action file for email: EMAIL_19bad130711d2b91_Latest_Accounts_Software_Jan_2026.md
+2026-02-18 16:11:10,700 - GmailWatcher - INFO - Created action file for email: EMAIL_19babff0bfa9d021_Welcome_to_OpenRouter.md
+2026-02-18 16:11:10,702 - GmailWatcher - INFO - Created action file for email: EMAIL_19bab972d0ad42d1_ubuntu_password.md
+2026-02-18 16:11:10,705 - GmailWatcher - INFO - Created action file for email: EMAIL_19b9fcaa3bb87a34_Finish_a_course_in_just_8_hours.md
+2026-02-18 16:11:10,708 - GmailWatcher - INFO - Created action file for email: EMAIL_19b957d2c822a30f_Courses_you_can_complete_in_8_hours_or_less.md
+2026-02-18 16:11:10,709 - GmailWatcher - INFO - Processed 32 new items
+2026-02-18 16:13:11,058 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 16:15:11,435 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 16:17:12,155 - GmailWatcher - INFO - Found 1 new important emails
+2026-02-18 16:17:12,190 - GmailWatcher - INFO - Created action file for email: EMAIL_19c70778fd76caae_Please_send_invoice_for_Rs_6001.md
+2026-02-18 16:17:12,192 - GmailWatcher - INFO - Processed 1 new items
+2026-02-18 16:19:12,634 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 16:21:13,276 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 16:23:13,659 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 16:25:14,099 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 16:27:14,447 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 16:29:15,166 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 16:31:15,566 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 16:33:15,915 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 16:35:16,279 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 16:37:16,685 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 16:39:17,056 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 16:40:15,979 - GmailWatcher - INFO - Stopping GmailWatcher due to keyboard interrupt
+2026-02-18 16:46:03,425 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-02-18 16:46:03,440 - GmailWatcher - INFO - Starting GmailWatcher
+2026-02-18 16:46:04,802 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-02-18 16:46:23,253 - GmailWatcher - INFO - Found 32 new important emails
+2026-02-18 16:46:23,288 - GmailWatcher - INFO - Created action file for email: EMAIL_19c70778fd76caae_Please_send_invoice_for_Rs_6001.md
+2026-02-18 16:46:23,290 - GmailWatcher - INFO - Created action file for email: EMAIL_19c704541daf4d95_Please_send_invoice_for_Rs_5000.md
+2026-02-18 16:46:23,292 - GmailWatcher - INFO - Created action file for email: EMAIL_19c70383ea903260_Urgent_Invoice_Required_for_Rs_2000.md
+2026-02-18 16:46:23,294 - GmailWatcher - INFO - Created action file for email: EMAIL_19c6fa5596127143_Send_me_invoice_1500_Rupees.md
+2026-02-18 16:46:23,298 - GmailWatcher - INFO - Created action file for email: EMAIL_19c6637ce0e7db2e_Ready_AI_For_Everyone.md
+2026-02-18 16:46:23,299 - GmailWatcher - INFO - Created action file for email: EMAIL_19c57da77f2186c0___This_weekend_only_40_off_Coursera_Plus.md
+2026-02-18 16:46:23,300 - GmailWatcher - INFO - Created action file for email: EMAIL_19c538d3ac719925_Welcome_to_your_Google_Developer_Profile.md
+2026-02-18 16:46:23,301 - GmailWatcher - INFO - Created action file for email: EMAIL_19c52b0253aa24ef__Supercharge_your_Power_BI_skills_with_Microsoft.md
+2026-02-18 16:46:23,303 - GmailWatcher - INFO - Created action file for email: EMAIL_19c4353243eba0a8_Ready_AI_For_Everyone.md
+2026-02-18 16:46:23,304 - GmailWatcher - INFO - Created action file for email: EMAIL_19c2e9bf5348e60a_New_Microsoft_Generative_AI_Certificate.md
+2026-02-18 16:46:23,306 - GmailWatcher - INFO - Created action file for email: EMAIL_19c1118cba5209b5_Earn_your_degree_online_from_leading_universities.md
+2026-02-18 16:46:23,307 - GmailWatcher - INFO - Created action file for email: EMAIL_19c09dcc0cb097c2__Final_days_to_save_50_and_gain_high-income_skills.md
+2026-02-18 16:46:23,308 - GmailWatcher - INFO - Created action file for email: EMAIL_19c01a593678dae4_Build_your_skills_expand_your_horizons.md
+2026-02-18 16:46:23,309 - GmailWatcher - INFO - Created action file for email: EMAIL_19bfb4db9013802a_Security_alert.md
+2026-02-18 16:46:23,311 - GmailWatcher - INFO - Created action file for email: EMAIL_19bf758a0dfc77f9_Learn_from_Google_IBM_Meta_and_more.md
+2026-02-18 16:46:23,313 - GmailWatcher - INFO - Created action file for email: EMAIL_19bed0bc6b3e5d98_These_programs_are_just_for_you.md
+2026-02-18 16:46:23,314 - GmailWatcher - INFO - Created action file for email: EMAIL_19be1074040b2f77_Security_alert.md
+2026-02-18 16:46:23,316 - GmailWatcher - INFO - Created action file for email: EMAIL_19bdd984847942a9_Your_personalized_recommendations_are_ready.md
+2026-02-18 16:46:23,317 - GmailWatcher - INFO - Created action file for email: EMAIL_19bdd0067b0b3a7e_Oracle_Password.md
+2026-02-18 16:46:23,318 - GmailWatcher - INFO - Created action file for email: EMAIL_19bcae56375f878d_Embedding_and_Multi-modal_models.md
+2026-02-18 16:46:23,319 - GmailWatcher - INFO - Created action file for email: EMAIL_19bc5bf0818e4147_Tool_calling_that_just_works.md
+2026-02-18 16:46:23,320 - GmailWatcher - INFO - Created action file for email: EMAIL_19bc098a03ca90b0_Comparing_different_models_with_the_same_prompt.md
+2026-02-18 16:46:23,322 - GmailWatcher - INFO - Created action file for email: EMAIL_19bbeb18799c82fc_Interested_in_becoming_a_digital_marketer.md
+2026-02-18 16:46:23,323 - GmailWatcher - INFO - Created action file for email: EMAIL_19bbb723c3bd685a_How_does_OpenRouter_pricing_work.md
+2026-02-18 16:46:23,324 - GmailWatcher - INFO - Created action file for email: EMAIL_19bb64bd9b12d9d0_Protecting_your_data_logging_and_training_policies.md
+2026-02-18 16:46:23,325 - GmailWatcher - INFO - Created action file for email: EMAIL_19bb1256ce10a365_Uptime_optimization_at_no_extra_cost.md
+2026-02-18 16:46:23,327 - GmailWatcher - INFO - Created action file for email: EMAIL_19baf3e123bd6520_Try_Coursera_Plus_for_free.md
+2026-02-18 16:46:23,328 - GmailWatcher - INFO - Created action file for email: EMAIL_19bad130711d2b91_Latest_Accounts_Software_Jan_2026.md
+2026-02-18 16:46:23,330 - GmailWatcher - INFO - Created action file for email: EMAIL_19babff0bfa9d021_Welcome_to_OpenRouter.md
+2026-02-18 16:46:23,331 - GmailWatcher - INFO - Created action file for email: EMAIL_19bab972d0ad42d1_ubuntu_password.md
+2026-02-18 16:46:23,333 - GmailWatcher - INFO - Created action file for email: EMAIL_19b9fcaa3bb87a34_Finish_a_course_in_just_8_hours.md
+2026-02-18 16:46:23,335 - GmailWatcher - INFO - Created action file for email: EMAIL_19b957d2c822a30f_Courses_you_can_complete_in_8_hours_or_less.md
+2026-02-18 16:46:23,337 - GmailWatcher - INFO - Processed 32 new items
+2026-02-18 16:48:23,683 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 16:50:24,035 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 16:52:24,394 - GmailWatcher - INFO - Found 0 new important emails
+2026-02-18 16:53:00,672 - GmailWatcher - INFO - Stopping GmailWatcher due to keyboard interrupt

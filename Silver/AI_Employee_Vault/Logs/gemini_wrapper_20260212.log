@@ -1,0 +1,13 @@
+2026-02-12 23:23:50,926 - INFO - Gemini Wrapper initialized successfully
+2026-02-12 23:23:50,926 - INFO - Calling Gemini API with prompt: Hello, this is a test. Please respond with 'Hello from Gemini'....
+2026-02-12 23:23:52,409 - ERROR - Gemini API call failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-12 23:23:52,411 - INFO - Dashboard updated with activity: Test activity from Gemini API
+2026-02-12 23:24:24,875 - INFO - Gemini Wrapper initialized successfully
+2026-02-12 23:24:24,876 - INFO - Calling Gemini API with prompt: Hello, this is a test. Please respond with Hello from Gemini....
+2026-02-12 23:24:26,268 - ERROR - Gemini API call failed: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-12 23:24:26,283 - INFO - Dashboard updated with activity: Test activity from working Gemini API
+2026-02-12 23:25:12,486 - INFO - Successfully initialized model: gemini-1.5-flash
+2026-02-12 23:25:12,487 - INFO - Gemini Wrapper initialized successfully
+2026-02-12 23:25:12,487 - INFO - Calling Gemini API with prompt: Hello, this is a test. Please respond with Hello from Gemini....
+2026-02-12 23:25:13,680 - ERROR - Gemini API call failed: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-02-12 23:25:13,685 - INFO - Dashboard updated with activity: Test activity from working Gemini API

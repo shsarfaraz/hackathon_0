@@ -1,0 +1,42 @@
+2026-03-04 17:49:16,555 - GmailWatcher - INFO - Loaded 154 processed email IDs from file
+2026-03-04 17:49:16,699 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-04 17:49:16,917 - GmailWatcher - INFO - Starting GmailWatcher
+2026-03-04 17:49:18,189 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-03-04 17:49:19,288 - GmailWatcher - ERROR - Error checking Gmail: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})
+2026-03-04 17:50:34,000 - GmailWatcher - INFO - Loaded 154 processed email IDs from file
+2026-03-04 17:50:34,006 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-04 17:50:34,023 - GmailWatcher - INFO - Starting GmailWatcher
+2026-03-04 17:50:34,945 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-03-04 17:50:36,282 - GmailWatcher - ERROR - Error checking Gmail: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})
+2026-03-04 18:11:53,733 - GmailWatcher - INFO - Loaded 154 processed email IDs from file
+2026-03-04 18:11:53,843 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-04 18:11:53,917 - GmailWatcher - INFO - Starting GmailWatcher
+2026-03-04 18:11:55,552 - google_auth_httplib2 - INFO - Refreshing credentials due to a 401 response. Attempt 1/2.
+2026-03-04 18:11:57,390 - GmailWatcher - ERROR - Error checking Gmail: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})
+2026-03-04 18:12:12,112 - GmailWatcher - INFO - Stopping GmailWatcher due to keyboard interrupt
+2026-03-04 18:22:46,868 - GmailWatcher - INFO - Loaded 154 processed email IDs from file
+2026-03-04 18:22:46,931 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-04 18:22:46,955 - GmailWatcher - INFO - Starting GmailWatcher
+2026-03-04 18:22:50,836 - GmailWatcher - INFO - Found 6 new unread emails
+2026-03-04 18:22:50,988 - GmailWatcher - INFO - Created action file for email: EMAIL_19cb8e98e71f5ac9_Security_alert.md
+2026-03-04 18:22:50,991 - GmailWatcher - INFO - Created action file for email: EMAIL_19cb73879c593235_Urgent_Need_Invoice.md
+2026-03-04 18:22:50,994 - GmailWatcher - INFO - Created action file for email: EMAIL_19cb44d66cb1efa1__Save_40_on_three_months_of_Coursera_Plus.md
+2026-03-04 18:22:50,998 - GmailWatcher - INFO - Created action file for email: EMAIL_19caebfc20aaad58_Ready_AI_For_Everyone.md
+2026-03-04 18:22:51,000 - GmailWatcher - INFO - Created action file for email: EMAIL_19ca31d735ce8236_Invoice_Need.md
+2026-03-04 18:22:51,007 - GmailWatcher - INFO - Created action file for email: EMAIL_19c9e93b9b2eabee_Poll_inside_find_out_what_job-critical_skills_othe.md
+2026-03-04 18:22:51,007 - GmailWatcher - INFO - Processed 6 new items
+2026-03-04 18:23:58,213 - GmailWatcher - INFO - Stopping GmailWatcher due to keyboard interrupt
+2026-03-04 18:24:17,756 - GmailWatcher - INFO - Loaded 160 processed email IDs from file
+2026-03-04 18:24:17,761 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-04 18:24:17,772 - GmailWatcher - INFO - Starting GmailWatcher
+2026-03-04 18:24:19,051 - GmailWatcher - INFO - Found 0 new unread emails
+2026-03-04 18:24:57,364 - GmailWatcher - INFO - Loaded 160 processed email IDs from file
+2026-03-04 18:24:57,369 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-03-04 18:24:57,381 - GmailWatcher - INFO - Starting GmailWatcher
+2026-03-04 18:24:58,534 - GmailWatcher - INFO - Found 0 new unread emails
+2026-03-04 18:26:58,914 - GmailWatcher - INFO - Found 0 new unread emails
+2026-03-04 18:28:59,275 - GmailWatcher - INFO - Found 0 new unread emails
+2026-03-04 18:31:00,703 - GmailWatcher - INFO - Found 1 new unread emails
+2026-03-04 18:31:01,476 - GmailWatcher - INFO - Created action file for email: EMAIL_19cb909fdbdd5e5a_Urgent_Invoice_Need.md
+2026-03-04 18:31:01,477 - GmailWatcher - INFO - Processed 1 new items
+2026-03-04 18:33:01,957 - GmailWatcher - INFO - Found 0 new unread emails

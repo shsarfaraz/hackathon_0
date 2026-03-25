@@ -1,0 +1,31 @@
+2026/03/08-18:30:22.739 4b30 Recovering log #25906
+2026/03/08-18:30:22.917 4b30 Reusing old log E:\GenerativeAI\hackathon_0\Silver\whatsapp_session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/025906.log 
+2026/03/08-18:30:24.612 4b30 Delete type=2 #25768
+2026/03/08-18:30:24.612 4b30 Delete type=2 #25801
+2026/03/08-18:30:24.612 4b30 Delete type=2 #25821
+2026/03/08-18:30:24.612 4b30 Delete type=2 #25822
+2026/03/08-18:30:24.612 4b30 Delete type=2 #25823
+2026/03/08-18:30:24.612 4b30 Delete type=2 #25824
+2026/03/08-18:30:24.612 4b30 Delete type=2 #25825
+2026/03/08-18:30:24.612 4b30 Delete type=2 #25826
+2026/03/08-18:30:24.613 4b30 Delete type=2 #25827
+2026/03/08-18:30:24.613 4b30 Delete type=2 #25920
+2026/03/08-18:30:24.613 4b30 Delete type=3 #20981
+2026/03/08-18:30:41.179 37fc Level-0 table #25962: started
+2026/03/08-18:30:46.544 37fc Level-0 table #25962: 1381386 bytes OK
+2026/03/08-18:30:46.844 37fc Delete type=0 #25906
+2026/03/08-18:30:47.799 1994 Compacting 1@1 + 9@2 files
+2026/03/08-18:30:48.427 1994 Generated table #25963@1: 16787 keys, 297629 bytes
+2026/03/08-18:30:48.881 1994 Generated table #25964@1: 198 keys, 22386 bytes
+2026/03/08-18:30:49.114 1994 Generated table #25965@1: 55 keys, 112786 bytes
+2026/03/08-18:30:50.055 1994 Generated table #25966@1: 1554 keys, 115539 bytes
+2026/03/08-18:30:50.226 1994 Generated table #25967@1: 373 keys, 52038 bytes
+2026/03/08-18:30:52.088 1994 Generated table #25968@1: 88922 keys, 2236128 bytes
+2026/03/08-18:30:54.878 1994 Generated table #25969@1: 102424 keys, 2251856 bytes
+2026/03/08-18:31:00.755 1994 Generated table #25970@1: 101763 keys, 2250592 bytes
+2026/03/08-18:31:05.733 1994 Generated table #25971@1: 75896 keys, 2232294 bytes
+2026/03/08-18:31:10.544 1994 Generated table #25972@1: 22031 keys, 2191049 bytes
+2026/03/08-18:31:15.239 1994 Generated table #25973@1: 31274 keys, 2188574 bytes
+2026/03/08-18:31:17.137 1994 Generated table #25974@1: 13751 keys, 968603 bytes
+2026/03/08-18:31:17.137 1994 Compacted 1@1 + 9@2 files => 14919474 bytes
+2026/03/08-18:31:17.443 1994 compacted to: files[ 0 0 12 68 0 0 0 ]

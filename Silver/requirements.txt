@@ -1,0 +1,78 @@
+# AI Employee Silver Tier - Requirements Installation Guide
+
+## System Requirements
+- Windows 10/11 or equivalent
+- Python 3.14 or higher
+- Minimum 8GB RAM
+- Stable internet connection
+
+## Required Python Packages
+Run these commands in Command Prompt or PowerShell:
+
+```bash
+pip install watchdog pyyaml playwright google-api-python-client google-auth-oauthlib google-auth-httplib2 apscheduler pydantic requests
+```
+
+## Playwright Browser Installation
+After installing playwright, run:
+
+```bash
+playwright install chromium
+```
+
+## Folder Structure
+After copying the Silver folder, ensure this structure exists:
+```
+AI_Employee_Vault/
+├── Inbox/
+├── Needs_Action/
+├── Done/
+├── Pending_Approval/
+├── Approved/
+├── Rejected/
+├── Skills/
+├── Logs/
+├── Plans/
+├── LinkedIn_Posts/
+├── Briefings/
+└── Reports/
+```
+
+## Running the System
+1. Open Command Prompt in the Silver folder
+2. Run: `start_ai_employee.bat`
+
+## Platform-Specific Setup
+
+### Gmail Integration
+- Create a Google Cloud project
+- Enable Gmail API
+- Download credentials as `gmail_credentials.json`
+- Place in the main Silver folder
+
+### WhatsApp Integration
+1. First time setup required:
+   - Open browser and go to https://web.whatsapp.com
+   - Scan QR code with your phone
+   - Login successful
+2. After login, the system will automatically detect your session
+3. The session will be saved in `whatsapp_session` folder
+
+### LinkedIn Integration
+1. First time setup required:
+   - Open browser and go to https://www.linkedin.com
+   - Login to your account
+   - The system will use saved session
+
+## Notes
+- For Gmail integration: Create gmail_credentials.json file
+- For WhatsApp: First time manual login required (then automatic)
+- For LinkedIn: First time manual login required (then automatic)
+- All other components will work automatically
+
+## Troubleshooting
+- If Playwright gives errors, try: `playwright install --force-all`
+- If packages don't install, try: `pip install --upgrade pip`
+- Make sure antivirus is not blocking the processes
+- For WhatsApp: Ensure you're logged in to WhatsApp Web in your main browser
+- For Gmail: Ensure API credentials are properly set up

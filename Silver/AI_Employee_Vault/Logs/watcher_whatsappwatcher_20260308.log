@@ -1,0 +1,194 @@
+2026-03-08 18:18:34,881 - WhatsAppWatcher - INFO - Starting WhatsAppWatcher
+2026-03-08 18:19:06,428 - WhatsAppWatcher - INFO - Trying Chrome at: C:\Users\Moon\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe
+2026-03-08 18:19:09,641 - WhatsAppWatcher - INFO - Successfully launched Chrome from: C:\Users\Moon\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe
+2026-03-08 18:19:48,631 - WhatsAppWatcher - INFO - Waiting for WhatsApp Web to load...
+2026-03-08 18:20:18,933 - WhatsAppWatcher - INFO - Current URL: https://web.whatsapp.com/
+2026-03-08 18:20:18,934 - WhatsAppWatcher - INFO - Waiting additional 15 seconds and re-checking...
+2026-03-08 18:20:33,959 - WhatsAppWatcher - ERROR - WhatsApp Web not logged in. Please log in manually first.
+2026-03-08 18:20:33,960 - WhatsAppWatcher - INFO - Run: python whatsapp_login.py
+2026-03-08 18:22:38,865 - WhatsAppWatcher - INFO - Trying Chrome at: C:\Users\Moon\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe
+2026-03-08 18:22:40,939 - WhatsAppWatcher - INFO - Successfully launched Chrome from: C:\Users\Moon\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe
+2026-03-08 18:22:43,269 - WhatsAppWatcher - INFO - Waiting for WhatsApp Web to load...
+2026-03-08 18:23:13,449 - WhatsAppWatcher - INFO - Current URL: https://web.whatsapp.com/
+2026-03-08 18:23:13,449 - WhatsAppWatcher - INFO - Waiting additional 15 seconds and re-checking...
+2026-03-08 18:23:28,545 - WhatsAppWatcher - ERROR - WhatsApp Web not logged in. Please log in manually first.
+2026-03-08 18:23:28,546 - WhatsAppWatcher - INFO - Run: python whatsapp_login.py
+2026-03-08 18:25:34,592 - WhatsAppWatcher - INFO - Trying Chrome at: C:\Users\Moon\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe
+2026-03-08 18:25:36,084 - WhatsAppWatcher - INFO - Successfully launched Chrome from: C:\Users\Moon\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe
+2026-03-08 18:25:37,972 - WhatsAppWatcher - INFO - Waiting for WhatsApp Web to load...
+2026-03-08 18:26:08,105 - WhatsAppWatcher - INFO - WhatsApp Web is logged in
+2026-03-08 18:26:08,106 - WhatsAppWatcher - INFO - WhatsApp is logged in. Saving session...
+2026-03-08 18:26:28,125 - WhatsAppWatcher - INFO - Looking for messages in recent chats...
+2026-03-08 18:26:28,149 - WhatsAppWatcher - INFO - Found 68 chat elements
+2026-03-08 18:26:28,197 - WhatsAppWatcher - INFO - Checking chat: FIVERR WORKSHOP
+2026-03-08 18:26:32,220 - WhatsAppWatcher - INFO - Found 2 messages with selector: .copyable-text
+2026-03-08 18:26:32,739 - WhatsAppWatcher - INFO - Checking chat: New PIxy Dale School
+2026-03-08 18:26:37,169 - WhatsAppWatcher - INFO - Found 32 messages with selector: div.message-out, div.message-in
+2026-03-08 18:26:37,619 - WhatsAppWatcher - INFO - Checking chat: Ghani Fabrics Wholesale
+2026-03-08 18:26:42,068 - WhatsAppWatcher - INFO - Found 9 messages with selector: div.message-out, div.message-in
+2026-03-08 18:26:42,412 - WhatsAppWatcher - INFO - Checking chat: All Pakistan Shift Bro on
+2026-03-08 18:26:47,787 - WhatsAppWatcher - INFO - Found 10 messages with selector: div.message-out, div.message-in
+2026-03-08 18:26:48,063 - WhatsAppWatcher - INFO - Checking chat: My Office Mobile Number Ufone
+2026-03-08 18:26:51,854 - WhatsAppWatcher - INFO - Found 36 messages with selector: div.message-out, div.message-in
+2026-03-08 18:26:51,940 - WhatsAppWatcher - INFO - Checking if message processed: My Office Mobile Number Ufone:urgent: Final submission test...
+2026-03-08 18:26:51,941 - WhatsAppWatcher - INFO - NEW MESSAGE - Processing...
+2026-03-08 18:26:51,942 - WhatsAppWatcher - INFO - KEYWORD MATCH! Keywords: ['urgent']
+2026-03-08 18:26:51,944 - WhatsAppWatcher - INFO - Message: urgent: Final submission test
+11:00 am
+2026-03-08 18:26:51,945 - WhatsAppWatcher - INFO - Marking message as processed...
+2026-03-08 18:26:51,950 - WhatsAppWatcher - INFO - Message hash saved: My Office Mobile Number Ufone:urgent: Final submis...
+2026-03-08 18:26:52,070 - WhatsAppWatcher - INFO - Checking if message processed: My Office Mobile Number Ufone:urgent: Second message 123...
+2026-03-08 18:26:52,073 - WhatsAppWatcher - INFO - NEW MESSAGE - Processing...
+2026-03-08 18:26:52,074 - WhatsAppWatcher - INFO - KEYWORD MATCH! Keywords: ['urgent']
+2026-03-08 18:26:52,077 - WhatsAppWatcher - INFO - Message: urgent: Second message 123
+11:42 am
+2026-03-08 18:26:52,081 - WhatsAppWatcher - INFO - Marking message as processed...
+2026-03-08 18:26:52,089 - WhatsAppWatcher - INFO - Message hash saved: My Office Mobile Number Ufone:urgent: Second messa...
+2026-03-08 18:26:52,224 - WhatsAppWatcher - INFO - Checking if message processed: My Office Mobile Number Ufone:urgent: Need invoice for payme...
+2026-03-08 18:26:52,227 - WhatsAppWatcher - INFO - NEW MESSAGE - Processing...
+2026-03-08 18:26:52,230 - WhatsAppWatcher - INFO - KEYWORD MATCH! Keywords: ['urgent', 'invoice', 'payment', 'need']
+2026-03-08 18:26:52,231 - WhatsAppWatcher - INFO - Message: urgent: Need invoice for payment of Rs. 8000/=
+2:30 pm
+2026-03-08 18:26:52,235 - WhatsAppWatcher - INFO - Marking message as processed...
+2026-03-08 18:26:52,238 - WhatsAppWatcher - INFO - Message hash saved: My Office Mobile Number Ufone:urgent: Need invoice...
+2026-03-08 18:26:52,307 - WhatsAppWatcher - INFO - Checking if message processed: My Office Mobile Number Ufone:urgent: Need invoice for payme...
+2026-03-08 18:26:52,381 - WhatsAppWatcher - INFO - Checking if message processed: My Office Mobile Number Ufone:urgent: Need invoice for payme...
+2026-03-08 18:26:52,419 - WhatsAppWatcher - INFO - Checking if message processed: My Office Mobile Number Ufone:urgent: Second message 123...
+2026-03-08 18:26:52,478 - WhatsAppWatcher - INFO - Checking if message processed: My Office Mobile Number Ufone:urgent: Second message 125...
+2026-03-08 18:26:52,479 - WhatsAppWatcher - INFO - NEW MESSAGE - Processing...
+2026-03-08 18:26:52,479 - WhatsAppWatcher - INFO - KEYWORD MATCH! Keywords: ['urgent']
+2026-03-08 18:26:52,480 - WhatsAppWatcher - INFO - Message: urgent: Second message 125
+9:16 am
+2026-03-08 18:26:52,483 - WhatsAppWatcher - INFO - Marking message as processed...
+2026-03-08 18:26:52,490 - WhatsAppWatcher - INFO - Message hash saved: My Office Mobile Number Ufone:urgent: Second messa...
+2026-03-08 18:26:53,129 - WhatsAppWatcher - INFO - Checking if message processed: My Office Mobile Number Ufone:urgent: Final submission test...
+2026-03-08 18:26:53,511 - WhatsAppWatcher - INFO - Checking if message processed: My Office Mobile Number Ufone:urgent: Final submission test...
+2026-03-08 18:26:53,610 - WhatsAppWatcher - INFO - Checking chat: Learn & Grow with Marium Afzal
+2026-03-08 18:26:58,241 - WhatsAppWatcher - INFO - Found 21 messages with selector: div.message-out, div.message-in
+2026-03-08 18:26:58,369 - WhatsAppWatcher - INFO - Checking if message processed: Learn & Grow with Marium Afzal:Jaweria Alam +92 324 2782967 ...
+2026-03-08 18:26:58,371 - WhatsAppWatcher - INFO - NEW MESSAGE - Processing...
+2026-03-08 18:26:58,373 - WhatsAppWatcher - INFO - KEYWORD MATCH! Keywords: ['now']
+2026-03-08 18:26:58,376 - WhatsAppWatcher - INFO - Message: Jaweria Alam
++92 324 2782967
+Yousuf
++92 345 3155319
+Alhamdulillah! 
+After comple
+2026-03-08 18:26:58,379 - WhatsAppWatcher - INFO - Marking message as processed...
+2026-03-08 18:26:58,383 - WhatsAppWatcher - INFO - Message hash saved: Learn & Grow with Marium Afzal:Jaweria Alam +92 32...
+2026-03-08 18:26:58,489 - WhatsAppWatcher - INFO - Checking if message processed: Learn & Grow with Marium Afzal:~MA +92 312 2018056 ---------...
+2026-03-08 18:26:58,491 - WhatsAppWatcher - INFO - NEW MESSAGE - Processing...
+2026-03-08 18:26:58,492 - WhatsAppWatcher - INFO - KEYWORD MATCH! Keywords: ['now']
+2026-03-08 18:26:58,492 - WhatsAppWatcher - INFO - Message: ~MA
++92 312 2018056
+---------
++92 303 5070436
+Aoa everyone hope all are doing we
+2026-03-08 18:26:58,493 - WhatsAppWatcher - INFO - Marking message as processed...
+2026-03-08 18:26:58,496 - WhatsAppWatcher - INFO - Message hash saved: Learn & Grow with Marium Afzal:~MA +92 312 2018056...
+2026-03-08 18:26:58,534 - WhatsAppWatcher - INFO - Checking chat: Zahid Shaukat Warid
+2026-03-08 18:27:02,363 - WhatsAppWatcher - INFO - Found 2 messages with selector: .copyable-text
+2026-03-08 18:27:02,420 - WhatsAppWatcher - INFO - Checking chat: Learn & Grow with Marium Afzal
+2026-03-08 18:27:06,401 - WhatsAppWatcher - INFO - Found 11 messages with selector: div.message-out, div.message-in
+2026-03-08 18:27:06,513 - WhatsAppWatcher - INFO - Checking if message processed: Learn & Grow with Marium Afzal:Jaweria Alam +92 324 2782967 ...
+2026-03-08 18:27:06,581 - WhatsAppWatcher - INFO - Checking if message processed: Learn & Grow with Marium Afzal:~MA +92 312 2018056 ---------...
+2026-03-08 18:27:06,609 - WhatsAppWatcher - INFO - Checking chat: Mehwish Zahid FSD
+2026-03-08 18:27:10,190 - WhatsAppWatcher - INFO - Found 2 messages with selector: .copyable-text
+2026-03-08 18:27:13,897 - WhatsAppWatcher - INFO - Found 17 messages with selector: div.message-out, div.message-in
+2026-03-08 18:27:14,221 - WhatsAppWatcher - INFO - Checking chat: Rizwan IT Class Fellow Governor Sindh
+2026-03-08 18:27:18,366 - WhatsAppWatcher - INFO - Found 14 messages with selector: div.message-out, div.message-in
+2026-03-08 18:27:18,422 - WhatsAppWatcher - INFO - NEW MESSAGE - Processing...
+2026-03-08 18:27:18,422 - WhatsAppWatcher - INFO - KEYWORD MATCH! Keywords: ['question']
+2026-03-08 18:27:18,429 - WhatsAppWatcher - INFO - Marking message as processed...
+2026-03-08 18:27:18,432 - WhatsAppWatcher - INFO - Message hash saved: Rizwan IT Class Fellow Governor Sindh:How to Learn...
+2026-03-08 18:27:18,715 - WhatsAppWatcher - INFO - Checking chat: 24/7 HD NEWS 20
+2026-03-08 18:27:23,176 - WhatsAppWatcher - INFO - Found 12 messages with selector: div.message-out, div.message-in
+2026-03-08 18:27:23,375 - WhatsAppWatcher - INFO - Checking chat: Apna 2 group
+2026-03-08 18:27:27,088 - WhatsAppWatcher - INFO - Found 9 messages with selector: div.message-out, div.message-in
+2026-03-08 18:27:27,293 - WhatsAppWatcher - INFO - Checking chat: SHEIKH RELATIVES GROUP
+2026-03-08 18:27:31,105 - WhatsAppWatcher - INFO - Found 3 messages with selector: .copyable-text
+2026-03-08 18:27:34,729 - WhatsAppWatcher - INFO - Found 1 messages with selector: div.message-out, div.message-in
+2026-03-08 18:27:44,890 - WhatsAppWatcher - INFO - Found 7 new WhatsApp messages with keywords
+2026-03-08 18:27:44,893 - WhatsAppWatcher - INFO - Created: WHATSAPP_My Office Mobile Number Ufone_1772976464.md in Pending_Approval
+2026-03-08 18:27:44,897 - WhatsAppWatcher - INFO - Created: WHATSAPP_My Office Mobile Number Ufone_1772976464.md in Pending_Approval
+2026-03-08 18:27:44,899 - WhatsAppWatcher - INFO - Created: WHATSAPP_My Office Mobile Number Ufone_1772976464.md in Pending_Approval
+2026-03-08 18:27:44,900 - WhatsAppWatcher - INFO - Created: WHATSAPP_My Office Mobile Number Ufone_1772976464.md in Pending_Approval
+2026-03-08 18:27:44,902 - WhatsAppWatcher - INFO - Created: WHATSAPP_Learn  Grow with Marium Afzal_1772976464.md in Pending_Approval
+2026-03-08 18:27:44,904 - WhatsAppWatcher - INFO - Created: WHATSAPP_Learn  Grow with Marium Afzal_1772976464.md in Pending_Approval
+2026-03-08 18:27:44,905 - WhatsAppWatcher - INFO - Created: WHATSAPP_Rizwan IT Class Fellow Governo_1772976464.md in Pending_Approval
+2026-03-08 18:27:44,906 - WhatsAppWatcher - INFO - Processed 7 new items
+2026-03-08 18:29:47,154 - WhatsAppWatcher - INFO - Trying Chrome at: C:\Users\Moon\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe
+2026-03-08 18:29:53,353 - WhatsAppWatcher - INFO - Successfully launched Chrome from: C:\Users\Moon\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe
+2026-03-08 18:30:21,682 - WhatsAppWatcher - INFO - Waiting for WhatsApp Web to load...
+2026-03-08 18:30:51,764 - WhatsAppWatcher - INFO - Current URL: https://web.whatsapp.com/
+2026-03-08 18:30:51,764 - WhatsAppWatcher - INFO - Waiting additional 15 seconds and re-checking...
+2026-03-08 18:31:06,813 - WhatsAppWatcher - INFO - WhatsApp Web is logged in (pane-side detected)
+2026-03-08 18:31:06,813 - WhatsAppWatcher - INFO - WhatsApp is logged in. Saving session...
+2026-03-08 18:31:26,843 - WhatsAppWatcher - INFO - Looking for messages in recent chats...
+2026-03-08 18:31:26,851 - WhatsAppWatcher - INFO - Found 68 chat elements
+2026-03-08 18:31:26,872 - WhatsAppWatcher - INFO - Checking chat: FIVERR WORKSHOP
+2026-03-08 18:31:30,308 - WhatsAppWatcher - INFO - Found 2 messages with selector: .copyable-text
+2026-03-08 18:31:34,057 - WhatsAppWatcher - INFO - Found 10 messages with selector: div.message-out, div.message-in
+2026-03-08 18:31:34,243 - WhatsAppWatcher - INFO - Checking chat: New PIxy Dale School
+2026-03-08 18:31:37,605 - WhatsAppWatcher - INFO - Found 1 messages with selector: div.message-out, div.message-in
+2026-03-08 18:31:37,639 - WhatsAppWatcher - INFO - Checking chat: Ghani Fabrics Wholesale
+2026-03-08 18:31:40,954 - WhatsAppWatcher - INFO - Found 1 messages with selector: div.message-out, div.message-in
+2026-03-08 18:31:40,981 - WhatsAppWatcher - INFO - Checking chat: Sofa Repairing Umair Surjani Town Back Side AL Mujeeb Hospital
+2026-03-08 18:31:44,213 - WhatsAppWatcher - INFO - Found 1 messages with selector: div.message-out, div.message-in
+2026-03-08 18:31:44,240 - WhatsAppWatcher - INFO - Checking chat: Zahid Shaukat Warid
+2026-03-08 18:31:47,577 - WhatsAppWatcher - INFO - Found 1 messages with selector: div.message-out, div.message-in
+2026-03-08 18:31:47,603 - WhatsAppWatcher - INFO - Checking chat: All Pakistan Shift Bro on
+2026-03-08 18:31:50,991 - WhatsAppWatcher - INFO - Found 1 messages with selector: div.message-out, div.message-in
+2026-03-08 18:31:51,013 - WhatsAppWatcher - INFO - Checking chat: My Office Mobile Number Ufone
+2026-03-08 18:31:54,410 - WhatsAppWatcher - INFO - Found 1 messages with selector: div.message-out, div.message-in
+2026-03-08 18:31:54,435 - WhatsAppWatcher - INFO - Checking chat: Learn & Grow with Marium Afzal
+2026-03-08 18:31:57,733 - WhatsAppWatcher - INFO - Found 1 messages with selector: div.message-out, div.message-in
+2026-03-08 18:31:57,741 - WhatsAppWatcher - INFO - Checking if message processed: Learn & Grow with Marium Afzal:~MA +92 312 2018056 ---------...
+2026-03-08 18:31:57,761 - WhatsAppWatcher - INFO - Checking chat: Mehwish Zahid FSD
+2026-03-08 18:32:01,010 - WhatsAppWatcher - INFO - Found 1 messages with selector: div.message-out, div.message-in
+2026-03-08 18:32:04,505 - WhatsAppWatcher - INFO - Found 1 messages with selector: div.message-out, div.message-in
+2026-03-08 18:32:04,537 - WhatsAppWatcher - INFO - Checking chat: Rizwan IT Class Fellow Governor Sindh
+2026-03-08 18:32:07,818 - WhatsAppWatcher - INFO - Found 1 messages with selector: div.message-out, div.message-in
+2026-03-08 18:32:07,837 - WhatsAppWatcher - INFO - Checking chat: 24/7 HD NEWS 20
+2026-03-08 18:32:11,143 - WhatsAppWatcher - INFO - Found 1 messages with selector: div.message-out, div.message-in
+2026-03-08 18:32:11,223 - WhatsAppWatcher - INFO - Checking chat: Apna 2 group
+2026-03-08 18:32:14,825 - WhatsAppWatcher - INFO - Found 1 messages with selector: div.message-out, div.message-in
+2026-03-08 18:32:16,009 - WhatsAppWatcher - INFO - Checking chat: SHEIKH RELATIVES GROUP
+2026-03-08 18:32:20,714 - WhatsAppWatcher - INFO - Found 3 messages with selector: .copyable-text
+2026-03-08 18:32:52,757 - WhatsAppWatcher - INFO - Found 0 new WhatsApp messages with keywords
+2026-03-08 18:34:55,120 - WhatsAppWatcher - INFO - Trying Chrome at: C:\Users\Moon\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe
+2026-03-08 18:34:56,466 - WhatsAppWatcher - INFO - Successfully launched Chrome from: C:\Users\Moon\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe
+2026-03-08 18:34:58,612 - WhatsAppWatcher - INFO - Waiting for WhatsApp Web to load...
+2026-03-08 18:35:28,735 - WhatsAppWatcher - INFO - WhatsApp Web is logged in
+2026-03-08 18:35:28,736 - WhatsAppWatcher - INFO - WhatsApp is logged in. Saving session...
+2026-03-08 18:35:48,783 - WhatsAppWatcher - INFO - Looking for messages in recent chats...
+2026-03-08 18:35:48,825 - WhatsAppWatcher - INFO - Found 68 chat elements
+2026-03-08 18:35:48,853 - WhatsAppWatcher - INFO - Checking chat: FIVERR WORKSHOP
+2026-03-08 18:35:52,307 - WhatsAppWatcher - INFO - Found 2 messages with selector: .copyable-text
+2026-03-08 18:35:52,411 - WhatsAppWatcher - INFO - Checking chat: New PIxy Dale School
+2026-03-08 18:35:56,118 - WhatsAppWatcher - INFO - Found 10 messages with selector: div.message-out, div.message-in
+2026-03-08 18:35:59,949 - WhatsAppWatcher - INFO - Found 10 messages with selector: div.message-out, div.message-in
+2026-03-08 18:36:00,139 - WhatsAppWatcher - INFO - Checking chat: Ghani Fabrics Wholesale
+2026-03-08 18:36:03,509 - WhatsAppWatcher - INFO - Found 1 messages with selector: div.message-out, div.message-in
+2026-03-08 18:36:03,548 - WhatsAppWatcher - INFO - Checking chat: Sofa Repairing Umair Surjani Town Back Side AL Mujeeb Hospital
+2026-03-08 18:36:06,874 - WhatsAppWatcher - INFO - Found 1 messages with selector: div.message-out, div.message-in
+2026-03-08 18:36:06,917 - WhatsAppWatcher - INFO - Checking chat: Zahid Shaukat Warid
+2026-03-08 18:36:10,254 - WhatsAppWatcher - INFO - Found 1 messages with selector: div.message-out, div.message-in
+2026-03-08 18:36:10,285 - WhatsAppWatcher - INFO - Checking chat: All Pakistan Shift Bro on
+2026-03-08 18:36:13,609 - WhatsAppWatcher - INFO - Found 1 messages with selector: div.message-out, div.message-in
+2026-03-08 18:36:13,642 - WhatsAppWatcher - INFO - Checking chat: My Office Mobile Number Ufone
+2026-03-08 18:36:17,401 - WhatsAppWatcher - INFO - Found 1 messages with selector: div.message-out, div.message-in
+2026-03-08 18:36:17,434 - WhatsAppWatcher - INFO - Checking chat: Learn & Grow with Marium Afzal
+2026-03-08 18:36:20,776 - WhatsAppWatcher - INFO - Found 1 messages with selector: div.message-out, div.message-in
+2026-03-08 18:36:20,790 - WhatsAppWatcher - INFO - Checking if message processed: Learn & Grow with Marium Afzal:~MA +92 312 2018056 ---------...
+2026-03-08 18:36:20,818 - WhatsAppWatcher - INFO - Checking chat: Mehwish Zahid FSD
+2026-03-08 18:36:24,106 - WhatsAppWatcher - INFO - Found 1 messages with selector: div.message-out, div.message-in
+2026-03-08 18:36:27,690 - WhatsAppWatcher - INFO - Found 1 messages with selector: div.message-out, div.message-in
+2026-03-08 18:36:27,737 - WhatsAppWatcher - INFO - Checking chat: Rizwan IT Class Fellow Governor Sindh
+2026-03-08 18:36:31,005 - WhatsAppWatcher - INFO - Found 1 messages with selector: div.message-out, div.message-in
+2026-03-08 18:36:31,048 - WhatsAppWatcher - INFO - Checking chat: 24/7 HD NEWS 20
+2026-03-08 18:36:34,373 - WhatsAppWatcher - INFO - Found 1 messages with selector: div.message-out, div.message-in
+2026-03-08 18:36:34,413 - WhatsAppWatcher - INFO - Checking chat: Apna 2 group
+2026-03-08 18:36:38,806 - WhatsAppWatcher - INFO - Found 1 messages with selector: div.message-out, div.message-in
+2026-03-08 18:36:38,952 - WhatsAppWatcher - INFO - Checking chat: SHEIKH RELATIVES GROUP
+2026-03-08 18:37:21,516 - WhatsAppWatcher - INFO - Found 0 new WhatsApp messages with keywords
