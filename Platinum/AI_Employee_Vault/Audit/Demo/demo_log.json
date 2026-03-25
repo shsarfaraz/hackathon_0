@@ -1,0 +1,126 @@
+{
+  "demo_type": "platinum_tier_email_flow",
+  "timestamp": "2026-03-15T15:37:11.720172",
+  "steps": [
+    {
+      "step": 1,
+      "timestamp": "15:36:51",
+      "actor": "External",
+      "description": "Email arrives in Gmail inbox"
+    },
+    {
+      "step": 2,
+      "timestamp": "15:36:52",
+      "actor": "Cloud Agent",
+      "description": "Cloud Agent (24/7) detects new email"
+    },
+    {
+      "step": 3,
+      "timestamp": "15:36:53",
+      "actor": "Cloud Agent",
+      "description": "Cloud Agent claims task (claim-by-move rule)"
+    },
+    {
+      "step": 4,
+      "timestamp": "15:36:54",
+      "actor": "Cloud Agent",
+      "description": "Cloud Agent reads and classifies email"
+    },
+    {
+      "step": 5,
+      "timestamp": "15:36:55",
+      "actor": "Cloud Agent",
+      "description": "Cloud Agent generates draft reply with invoice"
+    },
+    {
+      "step": 6,
+      "timestamp": "15:36:56",
+      "actor": "Cloud Agent",
+      "description": "Cloud Agent creates approval request"
+    },
+    {
+      "step": 7,
+      "timestamp": "15:36:57",
+      "actor": "Cloud Agent",
+      "description": "Cloud Agent writes to Updates/ directory"
+    },
+    {
+      "step": 8,
+      "timestamp": "15:36:58",
+      "actor": "Cloud Agent",
+      "description": "Cloud Agent releases task to Done"
+    },
+    {
+      "step": 9,
+      "timestamp": "15:36:59",
+      "actor": "Cloud Agent",
+      "description": "Cloud Agent pushes updates to Git (every 5 min)"
+    },
+    {
+      "step": 10,
+      "timestamp": "15:37:00",
+      "actor": "Local Agent",
+      "description": "Local Agent comes online (laptop opened)"
+    },
+    {
+      "step": 11,
+      "timestamp": "15:37:01",
+      "actor": "Local Agent",
+      "description": "Local Agent pulls updates from Git"
+    },
+    {
+      "step": 12,
+      "timestamp": "15:37:02",
+      "actor": "Local Agent",
+      "description": "Local Agent detects pending approval"
+    },
+    {
+      "step": 13,
+      "timestamp": "15:37:03",
+      "actor": "Human",
+      "description": "Human reviews approval request"
+    },
+    {
+      "step": 14,
+      "timestamp": "15:37:05",
+      "actor": "Human",
+      "description": "Human moves file to Approved/"
+    },
+    {
+      "step": 15,
+      "timestamp": "15:37:06",
+      "actor": "Local Agent",
+      "description": "Local Agent processes approved item"
+    },
+    {
+      "step": 16,
+      "timestamp": "15:37:07",
+      "actor": "Local Agent",
+      "description": "Local Agent sends email via Gmail MCP"
+    },
+    {
+      "step": 17,
+      "timestamp": "15:37:08",
+      "actor": "Local Agent",
+      "description": "Local Agent releases task to Done"
+    },
+    {
+      "step": 18,
+      "timestamp": "15:37:09",
+      "actor": "Local Agent",
+      "description": "Local Agent updates Dashboard.md"
+    },
+    {
+      "step": 19,
+      "timestamp": "15:37:10",
+      "actor": "Local Agent",
+      "description": "Local Agent pushes completion to Git"
+    },
+    {
+      "step": 20,
+      "timestamp": "15:37:11",
+      "actor": "System",
+      "description": "Demo complete!"
+    }
+  ]
+}

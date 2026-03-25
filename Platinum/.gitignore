@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables (IMPORTANT: Never commit secrets!)
+.env
+
+# Credentials
+*_credentials.json
+*_token.json
+gmail_credentials.json
+gmail_token.json
+*.p12
+
+# Session files
+whatsapp_session/
+linkedin_session/
+*.session
+
+# Logs
+*.log
+AI_Employee_Vault/Logs/
+
+# Generated files
+AI_Employee_Vault/Done/
+AI_Employee_Vault/Approved/
+AI_Employee_Vault/Rejected/
+AI_Employee_Vault/Pending_Approval/
+AI_Employee_Vault/Inbox/
+AI_Employee_Vault/Needs_Action/
+
+# Config files with secrets
+odoo_config.json
+social_media_config.json
+twitter_config.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Testing
+test_output.html
+*.test
+.pytest_cache/
+
+# Coverage
+htmlcov/
+.coverage
+.coverage.*
+
+# Temporary files
+*.tmp
+*.bak
+
+# Node modules (if any)
+node_modules/

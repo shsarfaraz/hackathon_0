@@ -1,0 +1,97 @@
+# Cloud Agent Configuration
+# Platinum Tier AI Employee
+# Always-On Executive Assistant (Drafts Only)
+
+agent_name: Cloud Agent
+role: Executive Assistant (Drafts Only)
+vault_path: /home/ubuntu/AI_Employee_Vault
+
+# Capabilities
+capabilities:
+  email_triage: true
+  draft_replies: true
+  social_post_drafts: true
+  accounting_drafts: true
+  invoice_generation: true
+  ceo_briefing_draft: true
+
+# Restrictions (Security)
+restrictions:
+  no_whatsapp: true              # WhatsApp session stays local
+  no_payments: true              # Payment credentials stay local
+  no_banking: true               # Banking credentials stay local
+  no_final_send: true            # Requires local approval
+  no_dashboard_write: true       # Dashboard is single-writer (Local)
+  requires_approval_for:
+    - all_emails
+    - all_social_posts
+    - all_invoices
+    - all_payments
+    - all_accounting_entries
+
+# Work Zones (Cloud Agent can access these)
+work_zones:
+  - /Inbox/
+  - /Needs_Action/Email/
+  - /Needs_Action/Social/
+  - /Needs_Action/Accounting/
+  - /In_Progress/Cloud/
+  - /Updates/
+  - /Signals/
+  - /Pending_Approval/
+  - /Briefings/
+  - /Reports/
+
+# Forbidden Zones (Cloud Agent CANNOT access)
+forbidden_zones:
+  - /Needs_Action/WhatsApp/      # Local only
+  - /In_Progress/Local/          # Other agent's workspace
+  - /Approved/                   # Local only
+  - /Rejected/                   # Local only
+  - /Dashboard.md                # Single-writer (Local)
+  - /.env                        # Never sync
+  - /gmail_credentials.json      # Never sync
+  - /banking_*/                  # Never sync
+
+# Sync Configuration
+sync:
+  method: git
+  interval_minutes: 5
+  auto_push: true
+  auto_pull: true
+  remote: origin
+  branch: main
+
+# MCP Servers (Draft-only mode)
+mcp_servers:
+  email:
+    enabled: true
+    mode: draft_only          # Can draft, cannot send
+  social_media:
+    enabled: true
+    mode: draft_only          # Can draft, cannot post
+  odoo:
+    enabled: true
+    mode: draft_only          # Can create draft invoices, cannot post
+  browser:
+    enabled: true
+    mode: read_only           # Can read web pages, cannot interact
+
+# AI Configuration
+ai:
+  provider: gemini            # or ollama, claude
+  model: gemini-2.0-flash
+  temperature: 0.7
+  max_tokens: 2048
+
+# Logging
+logging:
+  level: INFO
+  file: Logs/cloud_agent.log
+  audit_all_actions: true
+
+# Health Check
+health_check:
+  enabled: true
+  interval_minutes: 10
+  report_to_local: true

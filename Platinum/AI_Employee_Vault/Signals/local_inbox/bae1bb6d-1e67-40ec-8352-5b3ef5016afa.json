@@ -1,0 +1,14 @@
+{
+  "id": "bae1bb6d-1e67-40ec-8352-5b3ef5016afa",
+  "message_type": "test_message",
+  "sender": "cloud",
+  "receiver": "local",
+  "content": {
+    "test": "Hello from Cloud!",
+    "data": 123
+  },
+  "priority": "normal",
+  "timestamp": "2026-03-20T18:11:12.861491",
+  "read": true,
+  "acknowledged": false
+}

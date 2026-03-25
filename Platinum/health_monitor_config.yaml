@@ -1,0 +1,59 @@
+# Health Monitor Configuration
+# Only monitor services that are actually running
+
+services:
+  # Core Services (Running locally)
+  - name: gmail_watcher
+    type: process
+    pattern: gmail_watcher.py
+    auto_restart: true
+    
+  - name: whatsapp_watcher
+    type: process
+    pattern: whatsapp_watcher.py
+    auto_restart: true
+    
+  - name: orchestrator
+    type: process
+    pattern: orchestrator.py
+    auto_restart: true
+    
+  - name: local_agent
+    type: process
+    pattern: local_agent.py
+    auto_restart: true
+    
+  # Optional - Odoo (if using)
+  - name: odoo
+    type: http
+    url: http://localhost:8069
+    auto_restart: false  # Don't auto-restart Odoo
+
+  # Platinum Tier Services (COMMENTED OUT - not needed yet)
+  # - name: cloud_agent
+  #   type: process
+  #   pattern: cloud_agent.py
+  #   auto_restart: true
+  #
+  # - name: vault_sync
+  #   type: process
+  #   pattern: vault_sync.py
+  #   auto_restart: true
+  #
+  # - name: nginx
+  #   type: systemd
+  #   service_name: nginx
+  #   auto_restart: true
+
+# Resource thresholds
+resources:
+  cpu_threshold: 90      # Alert if CPU > 90%
+  memory_threshold: 90   # Alert if RAM > 90%
+  disk_threshold: 85     # Alert if Disk > 85%
+
+# Alerts
+alert_email: admin@example.com
+alert_webhook: ''
+
+# Check interval
+check_interval_seconds: 300  # Check every 5 minutes

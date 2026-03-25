@@ -1,0 +1,113 @@
+# Local Agent Configuration
+# Platinum Tier AI Employee
+# Executive Decision Maker (Approvals + Final Actions)
+
+agent_name: Local Agent
+role: Executive Decision Maker
+vault_path: E:\GenerativeAI\hackathon_0\Platinum\AI_Employee_Vault
+
+# Capabilities
+capabilities:
+  approval_workflow: true
+  whatsapp_messaging: true
+  payments_banking: true
+  final_send: true
+  social_posting: true
+  dashboard_updates: true
+  ceo_briefing_finalize: true
+
+# Restrictions (Security)
+restrictions:
+  no_cloud_sync_secrets: true   # Secrets never leave local machine
+  local_only_credentials: true  # Credentials stay local
+  whatsapp_local_only: true     # WhatsApp session never syncs
+  banking_local_only: true      # Banking credentials never sync
+
+# Work Zones (Local Agent can access these)
+work_zones:
+  - /Pending_Approval/
+  - /Approved/
+  - /Rejected/
+  - /Needs_Action/WhatsApp/
+  - /Needs_Action/Email/
+  - /Needs_Action/Social/
+  - /Needs_Action/Accounting/
+  - /In_Progress/Local/
+  - /In_Progress/Cloud/         # Can reclaim after timeout
+  - /Updates/
+  - /Signals/
+  - /Dashboard.md               # Single-writer (Local only)
+  - /Done/
+
+# Forbidden Zones (Local Agent CANNOT access)
+forbidden_zones:
+  - /In_Progress/Cloud/         # Unless reclaiming (timeout)
+  - /.env.example               # Template only
+  - /cloud_agent_config.yaml    # Cloud config
+
+# Sync Configuration
+sync:
+  method: git
+  interval_minutes: 5
+  auto_push: true
+  auto_pull: true
+  remote: origin
+  branch: main
+  merge_strategy: local_wins_dashboard  # Local always wins for Dashboard.md
+
+# MCP Servers (Full access mode)
+mcp_servers:
+  email:
+    enabled: true
+    mode: full                  # Can send emails
+    credentials_local: true     # Uses local Gmail credentials
+  whatsapp:
+    enabled: true
+    mode: full                  # Can send WhatsApp messages
+    session_local: true         # Uses local WhatsApp session
+  social_media:
+    enabled: true
+    mode: full                  # Can post to social media
+  payment:
+    enabled: true
+    mode: full                  # Can execute payments
+    credentials_local: true     # Uses local banking credentials
+  odoo:
+    enabled: true
+    mode: full                  # Can post accounting entries
+  browser:
+    enabled: true
+    mode: full                  # Can interact with web pages
+
+# AI Configuration
+ai:
+  provider: gemini              # or ollama, claude
+  model: gemini-2.0-flash
+  temperature: 0.7
+  max_tokens: 2048
+
+# Logging
+logging:
+  level: INFO
+  file: Logs/local_agent.log
+  audit_all_actions: true
+
+# Approval Settings
+approval:
+  auto_approve_cloud_drafts: false  # Require human approval for Cloud drafts
+  approval_timeout_hours: 24        # Auto-reject after 24 hours if no response
+  notify_on_approval: true          # Notify when approval is needed
+
+# Dashboard Settings
+dashboard:
+  single_writer: true               # Only Local Agent writes to Dashboard.md
+  update_interval_seconds: 60       # Update every minute
+  include_cloud_activity: true      # Include Cloud Agent activity from Updates/
+
+# Security Settings
+security:
+  encrypt_local_storage: false      # Optional: Encrypt vault
+  require_approval_for_payments_over: 100  # PKR/USD threshold
+  require_approval_for_new_recipients: true
+  max_emails_per_hour: 50
+  max_whatsapp_messages_per_hour: 100

@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "email": {
+      "command": ".venv\\Scripts\\python.exe",
+      "args": ["mcp_servers\\email_mcp.py"],
+      "env": {
+        "GMAIL_CREDENTIALS": "gmail_credentials.json",
+        "GMAIL_TOKEN": "gmail_token.json"
+      }
+    },
+    "twitter": {
+      "command": ".venv\\Scripts\\python.exe",
+      "args": ["mcp_servers\\twitter_mcp.py"],
+      "env": {
+        "TWITTER_CONFIG": "twitter_config.json"
+      }
+    }
+  }
+}
